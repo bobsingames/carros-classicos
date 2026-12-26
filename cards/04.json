@@ -1,16 +1,31 @@
 {
-    "number": "04/50",
+    "number": "04/52",
     "name": "KARMANN-GHIA",
+    "brand": "VOLKSWAGEN",
+    "version": "1200",
+    "body_type": "CUPÊ",
+    "points": null,
     "year": 1966,
-    "decade": "ANOS 60",
-    "engine": "1.2 BOXER",
     "launch_year": 1962,
-    "drivetrain": "TRASEIRA",
-    "power": "36 cv",
-    "top_speed": "118 km/h",
-    "zero_to_100": ">30 s",
-    "displacement": "1.192 cm³",
-    "weight": "820 kg",
-    "weight_to_power": "22,8 kg/cv",
+    "end_year": 1971,
+    "decade": "ANOS 60",
+    "specs": {
+        "engine": "1.2 BOXER",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 1192,
+        "units_produced": 29287
+    },
+    "stats": {
+        "power": 36,
+        "top_speed": 118,
+        "zero_to_100": 27,
+        "fuel_economy": 7.5,
+        "trunk": 141,
+        "production_years": 10,
+        "weight_kg": 820,
+        "price_brl_2026": 94100,
+        "score": 30
+    },
     "trivia": "Desenhado pelo estúdio italiano Ghia, o Karmann-Ghia combinava uma carroceria esportiva com a mecânica Volkswagen refrigerada a ar."
 }

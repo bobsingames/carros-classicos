@@ -1,16 +1,31 @@
 {
-    "number": "47/50",
-    "name": "DKW-VEMAG BELCAR",
-    "year": 1961,
-    "decade": "ANOS 60",
-    "engine": "1.0 2T 3CIL",
-    "launch_year": 1961,
-    "drivetrain": "DIANTEIRA",
-    "power": "50 cv",
-    "top_speed": "124,8 km/h",
-    "zero_to_100": "31,3 s",
-    "displacement": "981 cm³",
-    "weight": "940 kg",
-    "weight_to_power": "18,8 kg/cv",
-    "trivia": "O DKW-Vemag Belcar foi um marco da indústria brasileira, unindo a engenharia alemã da DKW com a produção nacional da Vemag. Tornou-se símbolo de elegância, durabilidade e confiança nas décadas de 50 e 60."
+    "number": "47/52",
+    "name": "ALFA ROMEO 2300",
+    "brand": "ALFA ROMEO",
+    "version": "B 2.3",
+    "body_type": "SEDÃ",
+    "points": null,
+    "year": 1977,
+    "launch_year": 1974,
+    "end_year": 1986,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "2.3 4CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 2310,
+        "units_produced": 30000
+    },
+    "stats": {
+        "power": 141,
+        "top_speed": 164,
+        "zero_to_100": 14.2,
+        "fuel_economy": 5.1,
+        "trunk": 436,
+        "production_years": 13,
+        "weight_kg": 1385,
+        "price_brl_2026": 138800,
+        "score": 59
+    },
+    "trivia": "Único Alfa Romeo fabricado em série no Brasil, o 2300 tinha duplo comando de válvulas, câmbio de cinco marchas e luxo de sobra para disputar clientes com Landau e Diplomata."
 }

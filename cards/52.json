@@ -1,0 +1,31 @@
+{
+    "number": "52/52",
+    "name": "ASTRA",
+    "brand": "CHEVROLET",
+    "version": "GSi 2.0 16V",
+    "body_type": "HATCH",
+    "points": null,
+    "year": 2003,
+    "launch_year": 1998,
+    "end_year": 2011,
+    "decade": "ANOS 00",
+    "specs": {
+        "engine": "2.0 16V",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1998,
+        "units_produced": 615000
+    },
+    "stats": {
+        "power": 136,
+        "top_speed": 201,
+        "zero_to_100": 10.9,
+        "fuel_economy": 6.9,
+        "trunk": 370,
+        "production_years": 14,
+        "weight_kg": 1180,
+        "price_brl_2026": 149200,
+        "score": 86
+    },
+    "trivia": "Produzido em São Caetano do Sul a partir de 1998, o Astra foi o sucessor do Kadett. O GSi trazia motor 2.0 16V de 136 cv, rodas de 16 polegadas e freios a disco nas quatro rodas."
+}

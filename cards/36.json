@@ -1,16 +1,31 @@
 {
-    "number": "36/50",
+    "number": "36/52",
     "name": "ELBA",
+    "brand": "FIAT",
+    "version": "CS 1.5",
+    "body_type": "PERUA",
+    "points": null,
     "year": 1986,
-    "decade": "ANOS 80",
-    "engine": "1.5 SEVEL",
     "launch_year": 1986,
-    "drivetrain": "DIANTEIRA",
-    "power": "71 cv",
-    "top_speed": "158 km/h",
-    "zero_to_100": "14,8 s",
-    "displacement": "1.498 cm³",
-    "weight": "1.010 kg",
-    "weight_to_power": "14,2 kg/cv",
+    "end_year": 1996,
+    "decade": "ANOS 80",
+    "specs": {
+        "engine": "1.5 SEVEL",
+        "fuel": "ÁLCOOL",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1498,
+        "units_produced": 150286
+    },
+    "stats": {
+        "power": 71.4,
+        "top_speed": 160,
+        "zero_to_100": 14.8,
+        "fuel_economy": 8,
+        "trunk": 610,
+        "production_years": 11,
+        "weight_kg": 912,
+        "price_brl_2026": 80600,
+        "score": 67
+    },
     "trivia": "Derivada do Uno, a Elba foi lançada em 1986 e se destacou pelo espaço para bagagem em uma carroceria compacta."
 }

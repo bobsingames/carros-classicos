@@ -1,16 +1,31 @@
 {
-    "number": "13/50",
+    "number": "13/52",
     "name": "VOYAGE",
+    "brand": "VOLKSWAGEN",
+    "version": "LS 1.5",
+    "body_type": "SEDÃ",
+    "points": null,
     "year": 1981,
-    "decade": "ANOS 80",
-    "engine": "1.5 BR",
     "launch_year": 1981,
-    "drivetrain": "DIANTEIRA",
-    "power": "78 cv",
-    "top_speed": "146,34 km/h",
-    "zero_to_100": "15,78 s",
-    "displacement": "1.471 cm³",
-    "weight": "860 kg",
-    "weight_to_power": "11,0 kg/cv",
+    "end_year": 1996,
+    "decade": "ANOS 80",
+    "specs": {
+        "engine": "1.5 BR",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1471,
+        "units_produced": 856471
+    },
+    "stats": {
+        "power": 78,
+        "top_speed": 146.3,
+        "zero_to_100": 15.78,
+        "fuel_economy": 9,
+        "trunk": 382,
+        "production_years": 16,
+        "weight_kg": 891,
+        "price_brl_2026": 97600,
+        "score": 70
+    },
     "trivia": "O Voyage chegou para ser a versão sedan do Gol e rapidamente conquistou os brasileiros, tornando-se um dos carros mais queridos e vendidos da história do país."
 }

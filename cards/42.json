@@ -1,16 +1,31 @@
 {
-    "number": "42/50",
-    "name": "GURGEL X-12",
-    "year": 1987,
-    "decade": "ANOS 80",
-    "engine": "1.6 BOXER",
-    "launch_year": 1975,
-    "drivetrain": "TRASEIRA",
-    "power": "54 cv",
-    "top_speed": "120 km/h",
-    "zero_to_100": "24,0 s",
-    "displacement": "1.584 cm³",
-    "weight": "855 kg",
-    "weight_to_power": "15,8 kg/cv",
-    "trivia": "O Gurgel X-12 foi um ícone da indústria brasileira, desenvolvido para o nosso clima e terreno, com estrutura em fibra de vidro, mecânica simples e grande resistência. Um verdadeiro símbolo de inovação nacional."
+    "number": "42/52",
+    "name": "TOYOTA BANDEIRANTE",
+    "brand": "TOYOTA",
+    "version": "JIPE 3.8",
+    "body_type": "JIPE",
+    "points": null,
+    "year": 1978,
+    "launch_year": 1962,
+    "end_year": 2001,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "3.8 DIESEL 4CIL",
+        "fuel": "DIESEL",
+        "drivetrain": "INTEGRAL",
+        "displacement_cm3": 3784,
+        "units_produced": 103750
+    },
+    "stats": {
+        "power": 95.3,
+        "top_speed": 106.6,
+        "zero_to_100": 29.7,
+        "fuel_economy": 7,
+        "trunk": 100,
+        "production_years": 40,
+        "weight_kg": 1580,
+        "price_brl_2026": 104000,
+        "score": 62
+    },
+    "trivia": "Primeiro Toyota produzido em série fora do Japão, o Bandeirante usava motor diesel Mercedes-Benz e tração 4x4, e virou sinônimo de resistência no interior do Brasil."
 }

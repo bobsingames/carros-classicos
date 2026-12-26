@@ -1,16 +1,31 @@
 {
-    "number": "27/50",
+    "number": "27/52",
     "name": "ESCORT XR3",
+    "brand": "FORD",
+    "version": "XR3 1.6",
+    "body_type": "HATCH",
+    "points": null,
     "year": 1986,
-    "decade": "ANOS 80",
-    "engine": "1.6 CHT",
     "launch_year": 1983,
-    "drivetrain": "DIANTEIRA",
-    "power": "82,9 cv",
-    "top_speed": "164,76 km/h",
-    "zero_to_100": "14,34 s",
-    "displacement": "1.555 cm³",
-    "weight": "940 kg",
-    "weight_to_power": "11,3 kg/cv",
+    "end_year": 2003,
+    "decade": "ANOS 80",
+    "specs": {
+        "engine": "1.6 CHT",
+        "fuel": "ÁLCOOL",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1555,
+        "units_produced": "N/D"
+    },
+    "stats": {
+        "power": 82.9,
+        "top_speed": 162.3,
+        "zero_to_100": 13.45,
+        "fuel_economy": 7.96,
+        "trunk": 305,
+        "production_years": 21,
+        "weight_kg": 936,
+        "price_brl_2026": 142400,
+        "score": 77
+    },
     "trivia": "O Escort XR3 foi um dos esportivos mais desejados dos anos 80 no Brasil, combinando desempenho, design marcante e um visual que até hoje é símbolo de estilo e personalidade."
 }

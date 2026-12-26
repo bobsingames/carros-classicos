@@ -1,16 +1,31 @@
 {
-    "number": "51/51",
-    "name": "PARATI",
-    "year": 1982,
-    "decade": "ANOS 80",
-    "engine": "1.6 4CIL",
-    "launch_year": 1982,
-    "drivetrain": "DIANTEIRA",
-    "power": "81 cv",
-    "top_speed": "157,8 km/h",
-    "zero_to_100": "13,91 s",
-    "displacement": "1.588 cm³",
-    "weight": "940 kg",
-    "weight_to_power": "11,6 kg/cv",
-    "trivia": "A Parati foi apresentada em 1982, como linha 1983, para completar a família Gol com uma perua compacta."
+    "number": "51/52",
+    "name": "VECTRA",
+    "brand": "CHEVROLET",
+    "version": "GSi 2.0 16V",
+    "body_type": "SEDÃ",
+    "points": null,
+    "year": 1994,
+    "launch_year": 1993,
+    "end_year": 2011,
+    "decade": "ANOS 90",
+    "specs": {
+        "engine": "2.0 16V",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1998,
+        "units_produced": 540000
+    },
+    "stats": {
+        "power": 150,
+        "top_speed": 207.7,
+        "zero_to_100": 9.22,
+        "fuel_economy": 10.67,
+        "trunk": 388,
+        "production_years": 19,
+        "weight_kg": 1235,
+        "price_brl_2026": 277700,
+        "score": 97
+    },
+    "trivia": "Na estreia, o Vectra GSi foi o carro nacional mais rápido e veloz já testado pela Quatro Rodas: 9,22 segundos no 0-100 e 207,7 km/h de máxima."
 }

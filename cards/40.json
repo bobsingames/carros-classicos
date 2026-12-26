@@ -1,16 +1,31 @@
 {
-    "number": "40/50",
+    "number": "40/52",
     "name": "MIURA",
+    "brand": "MIURA",
+    "version": "SPORT 1.6",
+    "body_type": "CUPÊ",
+    "points": null,
     "year": 1977,
-    "decade": "ANOS 70",
-    "engine": "1.6 BOXER",
     "launch_year": 1977,
-    "drivetrain": "TRASEIRA",
-    "power": "65 cv",
-    "top_speed": "130 km/h",
-    "zero_to_100": "23,0 s",
-    "displacement": "1.584 cm³",
-    "weight": "900 kg",
-    "weight_to_power": "13,8 kg/cv",
+    "end_year": 1992,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "1.6 BOXER",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 1584,
+        "units_produced": 3500
+    },
+    "stats": {
+        "power": 65,
+        "top_speed": 135.5,
+        "zero_to_100": 25,
+        "fuel_economy": 8.9,
+        "trunk": "N/D",
+        "production_years": 16,
+        "weight_kg": 840,
+        "price_brl_2026": 123300,
+        "score": 48
+    },
     "trivia": "O Miura Sport foi lançado em 1977 no Rio Grande do Sul e usava mecânica traseira da Volkswagen Brasília."
 }

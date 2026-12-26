@@ -1,16 +1,31 @@
 {
-    "number": "16/50",
+    "number": "16/52",
     "name": "CARAVAN",
-    "year": 1979,
-    "decade": "ANOS 70",
-    "engine": "4.1 6CIL",
+    "brand": "CHEVROLET",
+    "version": "SS 4.1",
+    "body_type": "PERUA",
+    "points": null,
+    "year": 1978,
     "launch_year": 1974,
-    "drivetrain": "TRASEIRA",
-    "power": "121 cv",
-    "top_speed": "187 km/h",
-    "zero_to_100": "11,5 s",
-    "displacement": "4.104 cm³",
-    "weight": "1.460 kg",
-    "weight_to_power": "12,1 kg/cv",
+    "end_year": 1992,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "4.1 6CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 4093,
+        "units_produced": 300000
+    },
+    "stats": {
+        "power": 171,
+        "top_speed": 162.9,
+        "zero_to_100": 12.9,
+        "fuel_economy": 6,
+        "trunk": 774,
+        "production_years": 19,
+        "weight_kg": 1250,
+        "price_brl_2026": 110600,
+        "score": 89
+    },
     "trivia": "A Caravan se tornou um símbolo de liberdade no Brasil, sendo a perua mais desejada da sua época, famosa pelo espaço, robustez e por acompanhar gerações em viagens inesquecíveis por todo o país."
 }

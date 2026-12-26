@@ -1,16 +1,31 @@
 {
-    "number": "06/50",
+    "number": "06/52",
     "name": "VARIANT",
+    "brand": "VOLKSWAGEN",
+    "version": "1600",
+    "body_type": "PERUA",
+    "points": null,
     "year": 1969,
-    "decade": "ANOS 60",
-    "engine": "1.6 AR",
     "launch_year": 1969,
-    "drivetrain": "TRASEIRA",
-    "power": "65 cv",
-    "top_speed": "134,2 km/h",
-    "zero_to_100": "23,1 s",
-    "displacement": "1.584 cm³",
-    "weight": "945 kg",
-    "weight_to_power": "14,5 kg/cv",
+    "end_year": 1977,
+    "decade": "ANOS 60",
+    "specs": {
+        "engine": "1.6 AR",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 1584,
+        "units_produced": 256760
+    },
+    "stats": {
+        "power": 65,
+        "top_speed": 134.2,
+        "zero_to_100": 23.1,
+        "fuel_economy": 7,
+        "trunk": 200,
+        "production_years": 9,
+        "weight_kg": 945,
+        "price_brl_2026": 78400,
+        "score": 34
+    },
     "trivia": "A Variant foi um dos primeiros carros familiares da Volkswagen no Brasil e se destacou pelo espaço interno, conforto e confiabilidade."
 }

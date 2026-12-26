@@ -1,16 +1,31 @@
 {
-    "number": "46/50",
-    "name": "SIMCA CHAMBORD",
-    "year": 1960,
-    "decade": "ANOS 60",
-    "engine": "2.4 V8",
-    "launch_year": 1959,
-    "drivetrain": "TRASEIRA",
-    "power": "84 cv",
-    "top_speed": "140 km/h",
-    "zero_to_100": "20,0 s",
-    "displacement": "2.351 cm³",
-    "weight": "1.410 kg",
-    "weight_to_power": "16,8 kg/cv",
-    "trivia": "O Simca Chambord foi um dos carros mais luxuosos e desejados do Brasil nos anos 60, combinando design elegante, conforto e desempenho, e se tornou símbolo de status e bom gosto de toda uma geração."
+    "number": "46/52",
+    "name": "DODGE POLARA",
+    "brand": "DODGE",
+    "version": "GL 1.8",
+    "body_type": "CUPÊ",
+    "points": null,
+    "year": 1976,
+    "launch_year": 1973,
+    "end_year": 1981,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "1.8 4CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 1799,
+        "units_produced": 92665
+    },
+    "stats": {
+        "power": 93,
+        "top_speed": 158,
+        "zero_to_100": 14.05,
+        "fuel_economy": 9,
+        "trunk": 316,
+        "production_years": 9,
+        "weight_kg": 972,
+        "price_brl_2026": 78300,
+        "score": 60
+    },
+    "trivia": "Nascido como Dodge 1800 em 1973, ganhou o nome Polara e um motor recalibrado em 1976. Ficou 6 segundos mais rápido no 0-100 e deixou para trás a fama de problemático."
 }

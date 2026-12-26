@@ -1,16 +1,31 @@
 {
-    "number": "14/50",
+    "number": "14/52",
     "name": "OPALA",
+    "brand": "CHEVROLET",
+    "version": "COMODORO 4.1",
+    "body_type": "CUPÊ",
+    "points": null,
     "year": 1980,
-    "decade": "ANOS 80",
-    "engine": "4.1 6CIL",
     "launch_year": 1968,
-    "drivetrain": "TRASEIRA",
-    "power": "121 cv",
-    "top_speed": "185 km/h",
-    "zero_to_100": "10,8 s",
-    "displacement": "4.104 cm³",
-    "weight": "1.310 kg",
-    "weight_to_power": "10,8 kg/cv",
-    "trivia": "O Opala foi o carro mais desejado do Brasil nos anos 80, sendo sinônimo de resistência, desempenho e status, e até hoje é um ícone da história automotiva nacional."
+    "end_year": 1992,
+    "decade": "ANOS 80",
+    "specs": {
+        "engine": "4.1 6CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 4093,
+        "units_produced": 1000000
+    },
+    "stats": {
+        "power": 121,
+        "top_speed": 171.6,
+        "zero_to_100": 11.7,
+        "fuel_economy": 6.1,
+        "trunk": 430,
+        "production_years": 25,
+        "weight_kg": 1310,
+        "price_brl_2026": 153100,
+        "score": 100
+    },
+    "trivia": "O Opala foi um dos carros mais desejados do Brasil, sinônimo de resistência, desempenho e status, e somou 1 milhão de unidades em 24 anos de história."
 }

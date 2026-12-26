@@ -1,16 +1,31 @@
 {
-    "number": "05/50",
+    "number": "05/52",
     "name": "SP2",
+    "brand": "VOLKSWAGEN",
+    "version": "1700",
+    "body_type": "CUPÊ",
+    "points": null,
     "year": 1972,
-    "decade": "ANOS 70",
-    "engine": "1.7 BOXER",
     "launch_year": 1972,
-    "drivetrain": "TRASEIRA",
-    "power": "75 cv",
-    "top_speed": "153 km/h",
-    "zero_to_100": "17,4 s",
-    "displacement": "1.678 cm³",
-    "weight": "890 kg",
-    "weight_to_power": "11,9 kg/cv",
-    "trivia": "O SP2 foi o carro mais esportivo já produzido pela Volkswagen no Brasil e se tornou um ícone de design, exclusividade e paixão entre os brasileiros."
+    "end_year": 1976,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "1.7 BOXER",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 1678,
+        "units_produced": 10205
+    },
+    "stats": {
+        "power": 75,
+        "top_speed": 153.1,
+        "zero_to_100": 17.4,
+        "fuel_economy": 6.9,
+        "trunk": 141,
+        "production_years": 5,
+        "weight_kg": 890,
+        "price_brl_2026": 105500,
+        "score": 40
+    },
+    "trivia": "Projetado no Brasil, o SP2 foi o esportivo da Volkswagen com motor 1700 e se tornou um ícone de design e exclusividade, com pouco mais de 10 mil unidades."
 }

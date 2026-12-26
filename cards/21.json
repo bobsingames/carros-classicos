@@ -1,16 +1,31 @@
 {
-    "number": "21/50",
+    "number": "21/52",
     "name": "VERANEIO",
+    "brand": "CHEVROLET",
+    "version": "CUSTOM 4.1",
+    "body_type": "PERUA",
+    "points": null,
     "year": 1989,
+    "launch_year": 1964,
+    "end_year": 1994,
     "decade": "ANOS 80",
-    "engine": "4.1 6CIL",
-    "launch_year": 1969,
-    "drivetrain": "TRASEIRA",
-    "power": "118 cv",
-    "top_speed": "142 km/h",
-    "zero_to_100": "21,3 s",
-    "displacement": "4.093 cm³",
-    "weight": "2.184 kg",
-    "weight_to_power": "18,5 kg/cv",
+    "specs": {
+        "engine": "4.1 6CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 4093,
+        "units_produced": 70000
+    },
+    "stats": {
+        "power": 118,
+        "top_speed": 142,
+        "zero_to_100": 21.3,
+        "fuel_economy": 4.4,
+        "trunk": 1240,
+        "production_years": 31,
+        "weight_kg": 2184,
+        "price_brl_2026": 156000,
+        "score": 83
+    },
     "trivia": "A Veraneio foi um verdadeiro ícone no Brasil, conhecida pelo espaço, robustez e versatilidade, sendo a escolha de famílias, fazendeiros, empresas e aventureiros por várias gerações."
 }

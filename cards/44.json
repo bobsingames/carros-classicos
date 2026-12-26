@@ -1,16 +1,31 @@
 {
-    "number": "44/50",
-    "name": "WILLYS JEEP",
-    "year": 1958,
-    "decade": "ANOS 50",
-    "engine": "2.6 6CIL",
-    "launch_year": 1958,
-    "drivetrain": "4x4",
-    "power": "90 cv",
-    "top_speed": "120 km/h",
-    "zero_to_100": "19,0 s",
-    "displacement": "2.638 cm³",
-    "weight": "1.360 kg",
-    "weight_to_power": "15,1 kg/cv",
-    "trivia": "O Willys Jeep foi um dos veículos mais importantes da história automotiva brasileira. Robusto, confiável e versátil, ajudou a abrir estradas, impulsionou o agro e conquistou aventureiros em todo o país."
+    "number": "44/52",
+    "name": "DODGE DART",
+    "brand": "DODGE",
+    "version": "SEDÃ 5.2 V8",
+    "body_type": "SEDÃ",
+    "points": null,
+    "year": 1970,
+    "launch_year": 1969,
+    "end_year": 1981,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "5.2 V8 318",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 5212,
+        "units_produced": 72666
+    },
+    "stats": {
+        "power": 198,
+        "top_speed": 175.5,
+        "zero_to_100": 12.0,
+        "fuel_economy": 5.5,
+        "trunk": 436,
+        "production_years": 13,
+        "weight_kg": 1480,
+        "price_brl_2026": 133800,
+        "score": 85
+    },
+    "trivia": "Lançado no fim de 1969, o Dart estreou no Brasil com o V8 318 de 5,2 litros, o maior motor de um carro de passeio nacional, e logo virou referência de desempenho."
 }

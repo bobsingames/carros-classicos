@@ -1,16 +1,31 @@
 {
-    "number": "29/50",
+    "number": "29/52",
     "name": "GALAXIE",
+    "brand": "FORD",
+    "version": "500 4.5",
+    "body_type": "SEDÃ",
+    "points": null,
     "year": 1967,
-    "decade": "ANOS 60",
-    "engine": "4.5 V8 272",
     "launch_year": 1967,
-    "drivetrain": "TRASEIRA",
-    "power": "164 cv",
-    "top_speed": "150 km/h",
-    "zero_to_100": "15,0 s",
-    "displacement": "4.458 cm³",
-    "weight": "1.780 kg",
-    "weight_to_power": "10,9 kg/cv",
+    "end_year": 1983,
+    "decade": "ANOS 60",
+    "specs": {
+        "engine": "4.5 V8 272",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 4458,
+        "units_produced": 77850
+    },
+    "stats": {
+        "power": 164,
+        "top_speed": 155,
+        "zero_to_100": 14.9,
+        "fuel_economy": 4,
+        "trunk": 400,
+        "production_years": 17,
+        "weight_kg": 1780,
+        "price_brl_2026": 145000,
+        "score": 73
+    },
     "trivia": "O Galaxie foi o carro mais luxuoso da Ford no Brasil, símbolo de status e sofisticação nos anos 60, sendo escolhido por políticos, empresários e grandes personalidades da época."
 }

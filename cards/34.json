@@ -1,16 +1,31 @@
 {
-    "number": "34/50",
+    "number": "34/52",
     "name": "TEMPRA TURBO",
+    "brand": "FIAT",
+    "version": "2.0 8V TURBO",
+    "body_type": "SEDÃ",
+    "points": null,
     "year": 1995,
+    "launch_year": 1991,
+    "end_year": 1998,
     "decade": "ANOS 90",
-    "engine": "2.0 8V TURBO",
-    "launch_year": 1994,
-    "drivetrain": "DIANTEIRA",
-    "power": "165 cv",
-    "top_speed": "220 km/h",
-    "zero_to_100": "8,2 s",
-    "displacement": "1.995 cm³",
-    "weight": "1.300 kg",
-    "weight_to_power": "7,9 kg/cv",
+    "specs": {
+        "engine": "2.0 8V TURBO",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1995,
+        "units_produced": "N/D"
+    },
+    "stats": {
+        "power": 165,
+        "top_speed": 212.8,
+        "zero_to_100": 8.23,
+        "fuel_economy": 8.3,
+        "trunk": 500,
+        "production_years": 8,
+        "weight_kg": 1275,
+        "price_brl_2026": 279900,
+        "score": 80
+    },
     "trivia": "O Tempra Turbo foi o sedã mais rápido do Brasil em sua época, combinando performance, conforto e tecnologia, e se tornou um verdadeiro sonho de consumo entre os apaixonados por carros na década de 90."
 }

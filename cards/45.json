@@ -1,16 +1,31 @@
 {
-    "number": "45/50",
-    "name": "AERO WILLYS",
-    "year": 1960,
-    "decade": "ANOS 60",
-    "engine": "2.6 6CIL",
-    "launch_year": 1960,
-    "drivetrain": "TRASEIRA",
-    "power": "90 cv",
-    "top_speed": "128,1 km/h",
-    "zero_to_100": "17,8 s",
-    "displacement": "2.638 cm³",
-    "weight": "1.390 kg",
-    "weight_to_power": "15,4 kg/cv",
-    "trivia": "Produzido no Brasil a partir de 1960, o Aero Willys combinava uma carroceria de sedã com o motor de seis cilindros da família Jeep."
+    "number": "45/52",
+    "name": "DODGE CHARGER R/T",
+    "brand": "DODGE",
+    "version": "R/T 5.2 V8",
+    "body_type": "CUPÊ",
+    "points": null,
+    "year": 1971,
+    "launch_year": 1970,
+    "end_year": 1980,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "5.2 V8 318",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 5212,
+        "units_produced": "N/D"
+    },
+    "stats": {
+        "power": 215,
+        "top_speed": 180,
+        "zero_to_100": 9.5,
+        "fuel_economy": 5,
+        "trunk": 436,
+        "production_years": 11,
+        "weight_kg": 1525,
+        "price_brl_2026": 149500,
+        "score": 88
+    },
+    "trivia": "Versão esportiva do Dart nacional, o Charger R/T tinha V8 de taxa de compressão mais alta e 215 cv, e foi apontado pela Quatro Rodas como o carro brasileiro mais veloz de sua estreia."
 }

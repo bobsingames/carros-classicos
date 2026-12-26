@@ -1,16 +1,31 @@
 {
-    "number": "22/50",
+    "number": "22/52",
     "name": "D20",
+    "brand": "CHEVROLET",
+    "version": "CABINE SIMPLES 3.9",
+    "body_type": "PICAPE",
+    "points": null,
     "year": 1985,
-    "decade": "ANOS 80",
-    "engine": "3.9 PERKINS DIESEL",
     "launch_year": 1985,
-    "drivetrain": "TRASEIRA",
-    "power": "86,4 cv",
-    "top_speed": "122,3 km/h",
-    "zero_to_100": "35,56 s",
-    "displacement": "3.871 cm³",
-    "weight": "2.020 kg",
-    "weight_to_power": "23,4 kg/cv",
+    "end_year": 1996,
+    "decade": "ANOS 80",
+    "specs": {
+        "engine": "3.9 PERKINS DIESEL",
+        "fuel": "DIESEL",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 3871,
+        "units_produced": "N/D"
+    },
+    "stats": {
+        "power": 86.4,
+        "top_speed": 122.3,
+        "zero_to_100": 35.56,
+        "fuel_economy": 9.7,
+        "trunk": 1846,
+        "production_years": 12,
+        "weight_kg": 2086,
+        "price_brl_2026": 176400,
+        "score": 75
+    },
     "trivia": "A D20 se tornou um símbolo de trabalho, resistência e versatilidade no Brasil, conquistando o campo, a cidade e o coração de milhares de brasileiros ao longo de décadas."
 }

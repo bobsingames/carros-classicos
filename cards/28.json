@@ -1,16 +1,31 @@
 {
-    "number": "28/50",
+    "number": "28/52",
     "name": "F-1000",
+    "brand": "FORD",
+    "version": "SUPER SÉRIE 3.9",
+    "body_type": "PICAPE",
+    "points": null,
     "year": 1985,
-    "decade": "ANOS 80",
-    "engine": "3.9 DIESEL 4CIL",
     "launch_year": 1979,
-    "drivetrain": "TRASEIRA",
-    "power": "83 cv",
-    "top_speed": "123 km/h",
-    "zero_to_100": "29,3 s",
-    "displacement": "3.922 cm³",
-    "weight": "2.010 kg",
-    "weight_to_power": "24,2 kg/cv",
+    "end_year": 1998,
+    "decade": "ANOS 80",
+    "specs": {
+        "engine": "3.9 DIESEL 4CIL",
+        "fuel": "DIESEL",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 3922,
+        "units_produced": "N/D"
+    },
+    "stats": {
+        "power": 86.4,
+        "top_speed": 119.6,
+        "zero_to_100": 32.19,
+        "fuel_economy": 12.9,
+        "trunk": 1100,
+        "production_years": 20,
+        "weight_kg": 2010,
+        "price_brl_2026": 199100,
+        "score": 84
+    },
     "trivia": "A F-1000 se tornou sinônimo de força e confiabilidade no campo e na cidade, sendo uma das picapes mais queridas e respeitadas da história do Brasil, ainda presente nas estradas até hoje."
 }

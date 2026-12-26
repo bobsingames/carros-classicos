@@ -1,16 +1,31 @@
 {
-    "number": "02/50",
+    "number": "02/52",
     "name": "KOMBI",
+    "brand": "VOLKSWAGEN",
+    "version": "STANDARD 1.5",
+    "body_type": "VAN",
+    "points": null,
     "year": 1975,
-    "decade": "ANOS 70",
-    "engine": "1.5 AR",
     "launch_year": 1957,
-    "drivetrain": "TRASEIRA",
-    "power": "48 cv",
-    "top_speed": "109 km/h",
-    "zero_to_100": "46,0 s",
-    "displacement": "1.493 cm³",
-    "weight": "1.120 kg",
-    "weight_to_power": "23,3 kg/cv",
+    "end_year": 2013,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "1.5 AR",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 1493,
+        "units_produced": 1551140
+    },
+    "stats": {
+        "power": 52,
+        "top_speed": 100,
+        "zero_to_100": 46,
+        "fuel_economy": 5,
+        "trunk": 750,
+        "production_years": 57,
+        "weight_kg": 1130,
+        "price_brl_2026": 113500,
+        "score": 66
+    },
     "trivia": "A Kombi se tornou um símbolo de liberdade no Brasil, sendo usada por famílias, trabalhadores e aventureiros em todo o país."
 }

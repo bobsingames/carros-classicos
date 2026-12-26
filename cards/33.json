@@ -1,16 +1,31 @@
 {
-    "number": "33/50",
+    "number": "33/52",
     "name": "UNO TURBO",
+    "brand": "FIAT",
+    "version": "1.4 TURBO",
+    "body_type": "HATCH",
+    "points": null,
     "year": 1994,
+    "launch_year": 1984,
+    "end_year": 2021,
     "decade": "ANOS 90",
-    "engine": "1.4 TURBO",
-    "launch_year": 1994,
-    "drivetrain": "DIANTEIRA",
-    "power": "118 cv",
-    "top_speed": "195 km/h",
-    "zero_to_100": "9,2 s",
-    "displacement": "1.372 cm³",
-    "weight": "970 kg",
-    "weight_to_power": "8,2 kg/cv",
+    "specs": {
+        "engine": "1.4 TURBO",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1372,
+        "units_produced": 1801
+    },
+    "stats": {
+        "power": 118,
+        "top_speed": 192.6,
+        "zero_to_100": 8.96,
+        "fuel_economy": 8.8,
+        "trunk": 290,
+        "production_years": 38,
+        "weight_kg": 975,
+        "price_brl_2026": 192500,
+        "score": 94
+    },
     "trivia": "O Uno Turbo foi o primeiro carro nacional com motor turbo de fábrica, trazendo desempenho, tecnologia e um visual exclusivo, e se tornou um ícone entre os entusiastas na década de 90."
 }

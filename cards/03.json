@@ -1,16 +1,31 @@
 {
-    "number": "03/50",
+    "number": "03/52",
     "name": "BRASÍLIA",
+    "brand": "VOLKSWAGEN",
+    "version": "1600",
+    "body_type": "HATCH",
+    "points": null,
     "year": 1973,
-    "decade": "ANOS 70",
-    "engine": "1.6 AR",
     "launch_year": 1973,
-    "drivetrain": "TRASEIRA",
-    "power": "65 cv",
-    "top_speed": "136 km/h",
-    "zero_to_100": "15,8 s",
-    "displacement": "1.584 cm³",
-    "weight": "930 kg",
-    "weight_to_power": "14,3 kg/cv",
+    "end_year": 1982,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "1.6 AR",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 1584,
+        "units_produced": 1050000
+    },
+    "stats": {
+        "power": 60,
+        "top_speed": 128.6,
+        "zero_to_100": 24.4,
+        "fuel_economy": 8.9,
+        "trunk": 135,
+        "production_years": 10,
+        "weight_kg": 894,
+        "price_brl_2026": 64900,
+        "score": 37
+    },
     "trivia": "A Brasília foi desenvolvida no Brasil sobre a base mecânica do Fusca e se destacou pelo aproveitamento do espaço interno."
 }

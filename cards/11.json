@@ -1,16 +1,31 @@
 {
-    "number": "11/50",
+    "number": "11/52",
     "name": "PARATI",
+    "brand": "VOLKSWAGEN",
+    "version": "LS 1.6",
+    "body_type": "PERUA",
+    "points": null,
     "year": 1986,
-    "decade": "ANOS 80",
-    "engine": "1.6 AP",
     "launch_year": 1982,
-    "drivetrain": "DIANTEIRA",
-    "power": "81 cv",
-    "top_speed": "154 km/h",
-    "zero_to_100": "14,6 s",
-    "displacement": "1.588 cm³",
-    "weight": "922 kg",
-    "weight_to_power": "11,4 kg/cv",
+    "end_year": 2012,
+    "decade": "ANOS 80",
+    "specs": {
+        "engine": "1.6 AP",
+        "fuel": "ÁLCOOL",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1588,
+        "units_produced": 920058
+    },
+    "stats": {
+        "power": 81,
+        "top_speed": 154,
+        "zero_to_100": 14.6,
+        "fuel_economy": 8.69,
+        "trunk": 530,
+        "production_years": 31,
+        "weight_kg": 922,
+        "price_brl_2026": 118600,
+        "score": 93
+    },
     "trivia": "A Parati se tornou um sucesso no Brasil por unir o conforto de um carro de passeio com o amplo espaço de uma perua, sendo a escolha de milhares de famílias, trabalhadores e aventureiros."
 }

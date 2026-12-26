@@ -1,16 +1,31 @@
 {
-    "number": "35/50",
+    "number": "35/52",
     "name": "PRÊMIO",
+    "brand": "FIAT",
+    "version": "CS 1.5",
+    "body_type": "SEDÃ",
+    "points": null,
     "year": 1985,
-    "decade": "ANOS 80",
-    "engine": "1.5 SEVEL",
     "launch_year": 1985,
-    "drivetrain": "DIANTEIRA",
-    "power": "74,1 cv",
-    "top_speed": "157 km/h",
-    "zero_to_100": "15,77 s",
-    "displacement": "1.498 cm³",
-    "weight": "934 kg",
-    "weight_to_power": "12,6 kg/cv",
+    "end_year": 1994,
+    "decade": "ANOS 80",
+    "specs": {
+        "engine": "1.5 SEVEL",
+        "fuel": "ÁLCOOL",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1498,
+        "units_produced": 180000
+    },
+    "stats": {
+        "power": 71.4,
+        "top_speed": 157,
+        "zero_to_100": 15.77,
+        "fuel_economy": 8.3,
+        "trunk": 530,
+        "production_years": 10,
+        "weight_kg": 934,
+        "price_brl_2026": 80600,
+        "score": 61
+    },
     "trivia": "O Fiat Prêmio foi a versão sedã do Uno e se destacou pelo espaço interno, economia e confiabilidade, se tornando um dos carros mais queridos e presentes nas famílias brasileiras nos anos 80 e 90."
 }

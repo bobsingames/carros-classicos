@@ -1,16 +1,31 @@
 {
-    "number": "41/50",
+    "number": "41/52",
     "name": "SANTA MATILDE",
+    "brand": "SANTA MATILDE",
+    "version": "SM 4.1",
+    "body_type": "CUPÊ",
+    "points": null,
     "year": 1981,
-    "decade": "ANOS 80",
-    "engine": "4.1 250-S",
     "launch_year": 1978,
-    "drivetrain": "TRASEIRA",
-    "power": "171 cv",
-    "top_speed": "170 km/h",
-    "zero_to_100": "13,1 s",
-    "displacement": "4.093 cm³",
-    "weight": "1.270 kg",
-    "weight_to_power": "7,4 kg/cv",
+    "end_year": 1988,
+    "decade": "ANOS 80",
+    "specs": {
+        "engine": "4.1 250-S",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 4093,
+        "units_produced": 937
+    },
+    "stats": {
+        "power": 171,
+        "top_speed": 170,
+        "zero_to_100": 13.1,
+        "fuel_economy": 6,
+        "trunk": 250,
+        "production_years": 11,
+        "weight_kg": 1240,
+        "price_brl_2026": 233500,
+        "score": 64
+    },
     "trivia": "Fabricado pela Companhia Industrial Santa Matilde em Três Rios, o SM 4.1 combinava uma carroceria de fibra de vidro com o seis-cilindros do Chevrolet Opala."
 }

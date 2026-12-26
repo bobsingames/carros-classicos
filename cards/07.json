@@ -1,16 +1,31 @@
 {
-    "number": "07/50",
+    "number": "07/52",
     "name": "PASSAT",
+    "brand": "VOLKSWAGEN",
+    "version": "L 1.5",
+    "body_type": "SEDÃ",
+    "points": null,
     "year": 1974,
-    "decade": "ANOS 70",
-    "engine": "1.5 4CIL",
     "launch_year": 1974,
-    "drivetrain": "DIANTEIRA",
-    "power": "78 cv",
-    "top_speed": "146 km/h",
-    "zero_to_100": "16,5 s",
-    "displacement": "1.471 cm³",
-    "weight": "970 kg",
-    "weight_to_power": "12,4 kg/cv",
+    "end_year": 1988,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "1.5 4CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1471,
+        "units_produced": 897829
+    },
+    "stats": {
+        "power": 78,
+        "top_speed": 150,
+        "zero_to_100": 16.1,
+        "fuel_economy": 9,
+        "trunk": 362,
+        "production_years": 15,
+        "weight_kg": 910,
+        "price_brl_2026": 58300,
+        "score": 65
+    },
     "trivia": "O Passat inaugurou na Volkswagen brasileira a combinação de motor dianteiro refrigerado a água e tração dianteira."
 }

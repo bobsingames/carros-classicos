@@ -1,16 +1,31 @@
 {
-    "number": "25/50",
+    "number": "25/52",
     "name": "CORCEL II",
+    "brand": "FORD",
+    "version": "1.4",
+    "body_type": "CUPÊ",
+    "points": null,
     "year": 1978,
-    "decade": "ANOS 70",
-    "engine": "1.4 4CIL",
     "launch_year": 1977,
-    "drivetrain": "DIANTEIRA",
-    "power": "72 cv",
-    "top_speed": "150 km/h",
-    "zero_to_100": "17,2 s",
-    "displacement": "1.372 cm³",
-    "weight": "964 kg",
-    "weight_to_power": "13,4 kg/cv",
+    "end_year": 1986,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "1.4 4CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1372,
+        "units_produced": 750000
+    },
+    "stats": {
+        "power": 72,
+        "top_speed": 150,
+        "zero_to_100": 17.2,
+        "fuel_economy": 8.5,
+        "trunk": 380,
+        "production_years": 10,
+        "weight_kg": 964,
+        "price_brl_2026": 53100,
+        "score": 53
+    },
     "trivia": "O Corcel II trouxe um design mais moderno, maior conforto e melhor acabamento, se tornando um dos carros mais vendidos do Brasil e um verdadeiro símbolo de uma nova era nas ruas do país."
 }

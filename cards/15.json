@@ -1,16 +1,31 @@
 {
-    "number": "15/50",
+    "number": "15/52",
     "name": "OPALA SS",
+    "brand": "CHEVROLET",
+    "version": "SS-6 4.1",
+    "body_type": "CUPÊ",
+    "points": null,
     "year": 1978,
+    "launch_year": 1968,
+    "end_year": 1992,
     "decade": "ANOS 70",
-    "engine": "4.1 250-S",
-    "launch_year": 1970,
-    "drivetrain": "TRASEIRA",
-    "power": "171 cv",
-    "top_speed": "189,48 km/h",
-    "zero_to_100": "9,2 s",
-    "displacement": "4.104 cm³",
-    "weight": "1.380 kg",
-    "weight_to_power": "8,1 kg/cv",
+    "specs": {
+        "engine": "4.1 250-S",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 4093,
+        "units_produced": "N/D"
+    },
+    "stats": {
+        "power": 171,
+        "top_speed": 189.5,
+        "zero_to_100": 9.2,
+        "fuel_economy": 4.5,
+        "trunk": 430,
+        "production_years": 25,
+        "weight_kg": 1236,
+        "price_brl_2026": 126400,
+        "score": 95
+    },
     "trivia": "O Opala SS foi o sonho de toda uma geração, unindo força, estilo e personalidade. Até hoje é um dos muscle cars mais amados e respeitados do Brasil."
 }

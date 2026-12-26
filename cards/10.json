@@ -1,16 +1,31 @@
 {
-    "number": "10/50",
+    "number": "10/52",
     "name": "SANTANA",
+    "brand": "VOLKSWAGEN",
+    "version": "CS 1.8",
+    "body_type": "SEDÃ",
+    "points": null,
     "year": 1984,
-    "decade": "ANOS 80",
-    "engine": "1.8 (GASOLINA)",
     "launch_year": 1984,
-    "drivetrain": "DIANTEIRA",
-    "power": "85 cv",
-    "top_speed": "167 km/h",
-    "zero_to_100": "13,0 s",
-    "displacement": "1.781 cm³",
-    "weight": "1.070 kg",
-    "weight_to_power": "12,6 kg/cv",
+    "end_year": 2006,
+    "decade": "ANOS 80",
+    "specs": {
+        "engine": "1.8 (GASOLINA)",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1781,
+        "units_produced": 548494
+    },
+    "stats": {
+        "power": 85,
+        "top_speed": 167,
+        "zero_to_100": 13.0,
+        "fuel_economy": 7.3,
+        "trunk": 394,
+        "production_years": 23,
+        "weight_kg": 1070,
+        "price_brl_2026": 128900,
+        "score": 92
+    },
     "trivia": "Derivado da segunda geração do Passat europeu, o Santana marcou a entrada da Volkswagen brasileira no segmento de sedãs médios."
 }

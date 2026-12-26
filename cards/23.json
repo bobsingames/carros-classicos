@@ -1,16 +1,31 @@
 {
-    "number": "23/50",
+    "number": "23/52",
     "name": "MAVERICK",
+    "brand": "FORD",
+    "version": "SUPER 3.0",
+    "body_type": "CUPÊ",
+    "points": null,
     "year": 1974,
-    "decade": "ANOS 70",
-    "engine": "4.9 V8 302",
     "launch_year": 1973,
-    "drivetrain": "TRASEIRA",
-    "power": "197 cv",
-    "top_speed": "178 km/h",
-    "zero_to_100": "11,6 s",
-    "displacement": "4.950 cm³",
-    "weight": "1.394 kg",
-    "weight_to_power": "7,1 kg/cv",
-    "trivia": "O Maverick foi um fenômeno no Brasil, unindo desempenho, robustez e um design inesquecível, se tornando um dos muscle cars mais admirados e desejados até hoje."
+    "end_year": 1979,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "3.0 6CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 3014,
+        "units_produced": 108106
+    },
+    "stats": {
+        "power": 112,
+        "top_speed": 148.1,
+        "zero_to_100": 20.8,
+        "fuel_economy": 5,
+        "trunk": 417,
+        "production_years": 7,
+        "weight_kg": 1372,
+        "price_brl_2026": 95500,
+        "score": 31
+    },
+    "trivia": "Lançado em 1973 para enfrentar o Opala, o Maverick de seis cilindros usava um motor de origem Willys. A crítica da época dizia que andava como um quatro e bebia como um oito."
 }

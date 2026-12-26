@@ -1,16 +1,31 @@
 {
-    "number": "31/50",
+    "number": "31/52",
     "name": "FIAT 147",
+    "brand": "FIAT",
+    "version": "L 1050",
+    "body_type": "HATCH",
+    "points": null,
     "year": 1976,
-    "decade": "ANOS 70",
-    "engine": "1.05 4CIL",
     "launch_year": 1976,
-    "drivetrain": "DIANTEIRA",
-    "power": "55 cv",
-    "top_speed": "136 km/h",
-    "zero_to_100": "19,4 s",
-    "displacement": "1.048 cm³",
-    "weight": "780 kg",
-    "weight_to_power": "14,2 kg/cv",
-    "trivia": "O Fiat 147 foi o primeiro carro da Fiat produzido no Brasil e se tornou um dos maiores sucessos populares do país, conhecido pelo baixo consumo, manutenção simples e por ter colocado milhões de brasileiros sobre rodas."
+    "end_year": 1986,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "1.05 4CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1048,
+        "units_produced": 709230
+    },
+    "stats": {
+        "power": 55,
+        "top_speed": 136,
+        "zero_to_100": 19.4,
+        "fuel_economy": 12.3,
+        "trunk": 350,
+        "production_years": 11,
+        "weight_kg": 780,
+        "price_brl_2026": 46500,
+        "score": 45
+    },
+    "trivia": "O Fiat 147 foi o primeiro carro da Fiat produzido no Brasil e, em 1979, o primeiro a álcool feito em série no país. Era conhecido pelo baixo consumo e pela manutenção simples."
 }

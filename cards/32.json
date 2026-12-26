@@ -1,16 +1,31 @@
 {
-    "number": "32/50",
+    "number": "32/52",
     "name": "UNO",
+    "brand": "FIAT",
+    "version": "S 1.050",
+    "body_type": "HATCH",
+    "points": null,
     "year": 1984,
-    "decade": "ANOS 80",
-    "engine": "1.05 4CIL",
     "launch_year": 1984,
-    "drivetrain": "DIANTEIRA",
-    "power": "52 cv",
-    "top_speed": "139,3 km/h",
-    "zero_to_100": "18,24 s",
-    "displacement": "1.049 cm³",
-    "weight": "820 kg",
-    "weight_to_power": "15,8 kg/cv",
+    "end_year": 2021,
+    "decade": "ANOS 80",
+    "specs": {
+        "engine": "1.0 4CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1049,
+        "units_produced": 4379356
+    },
+    "stats": {
+        "power": 52,
+        "top_speed": 139.3,
+        "zero_to_100": 18.24,
+        "fuel_economy": 12.3,
+        "trunk": 290,
+        "production_years": 38,
+        "weight_kg": 820,
+        "price_brl_2026": 73800,
+        "score": 76
+    },
     "trivia": "O Fiat Uno foi um marco no Brasil por unir economia, robustez e praticidade, se tornando um dos carros mais vendidos da história e presença garantida nas ruas de todo o país."
 }

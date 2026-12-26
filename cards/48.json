@@ -1,16 +1,31 @@
 {
-    "number": "48/50",
+    "number": "48/52",
     "name": "GOL GTS",
+    "brand": "VOLKSWAGEN",
+    "version": "GTS 1.8",
+    "body_type": "HATCH",
+    "points": null,
     "year": 1988,
+    "launch_year": 1980,
+    "end_year": 2022,
     "decade": "ANOS 80",
-    "engine": "1.8 AP",
-    "launch_year": 1987,
-    "drivetrain": "DIANTEIRA",
-    "power": "99 cv",
-    "top_speed": "168 km/h",
-    "zero_to_100": "10,65 s",
-    "displacement": "1.781 cm³",
-    "weight": "940 kg",
-    "weight_to_power": "9,5 kg/cv",
+    "specs": {
+        "engine": "1.8 AP",
+        "fuel": "ÁLCOOL",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1781,
+        "units_produced": "N/D"
+    },
+    "stats": {
+        "power": 99,
+        "top_speed": 168,
+        "zero_to_100": 10.65,
+        "fuel_economy": 6.4,
+        "trunk": 273,
+        "production_years": 43,
+        "weight_kg": 940,
+        "price_brl_2026": 190000,
+        "score": 99
+    },
     "trivia": "O Gol GTS foi a versão esportiva do Gol antes da chegada do lendário GTI."
 }

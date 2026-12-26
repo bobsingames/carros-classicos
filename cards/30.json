@@ -1,16 +1,31 @@
 {
-    "number": "30/50",
+    "number": "30/52",
     "name": "LANDAU",
+    "brand": "FORD",
+    "version": "5.0 V8",
+    "body_type": "SEDÃ",
+    "points": null,
     "year": 1976,
+    "launch_year": 1971,
+    "end_year": 1983,
     "decade": "ANOS 70",
-    "engine": "5.0 V8 302",
-    "launch_year": 1976,
-    "drivetrain": "TRASEIRA",
-    "power": "199 cv",
-    "top_speed": "158 km/h",
-    "zero_to_100": "14,0 s",
-    "displacement": "4.950 cm³",
-    "weight": "1.728 kg",
-    "weight_to_power": "8,7 kg/cv",
+    "specs": {
+        "engine": "5.0 V8 302",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 4942,
+        "units_produced": "N/D"
+    },
+    "stats": {
+        "power": 199,
+        "top_speed": 158,
+        "zero_to_100": 14.0,
+        "fuel_economy": 4,
+        "trunk": 400,
+        "production_years": 13,
+        "weight_kg": 1838,
+        "price_brl_2026": 184600,
+        "score": 68
+    },
     "trivia": "O Landau foi o modelo mais luxuoso da Ford no Brasil, sinônimo de status e sofisticação, muito utilizado por políticos, empresários e grandes personalidades na década de 70."
 }

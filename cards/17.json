@@ -1,16 +1,31 @@
 {
-    "number": "17/50",
+    "number": "17/52",
     "name": "CHEVETTE",
+    "brand": "CHEVROLET",
+    "version": "1.4",
+    "body_type": "SEDÃ",
+    "points": null,
     "year": 1973,
-    "decade": "ANOS 70",
-    "engine": "1.4 OPEL",
     "launch_year": 1973,
-    "drivetrain": "TRASEIRA",
-    "power": "68 cv",
-    "top_speed": "140 km/h",
-    "zero_to_100": "19,1 s",
-    "displacement": "1.398 cm³",
-    "weight": "880 kg",
-    "weight_to_power": "12,9 kg/cv",
+    "end_year": 1993,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "1.4 OPEL",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 1398,
+        "units_produced": 1600000
+    },
+    "stats": {
+        "power": 68,
+        "top_speed": 140,
+        "zero_to_100": 19.1,
+        "fuel_economy": 11,
+        "trunk": 323,
+        "production_years": 21,
+        "weight_kg": 880,
+        "price_brl_2026": 66100,
+        "score": 63
+    },
     "trivia": "O Chevette foi um dos carros mais populares do Brasil, conhecido pela economia, manutenção acessível e pela durabilidade que o transformou em companheiro de gerações dentro e fora da cidade."
 }

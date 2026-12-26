@@ -1,16 +1,31 @@
 {
-    "number": "18/50",
+    "number": "18/52",
     "name": "MONZA",
+    "brand": "CHEVROLET",
+    "version": "SL/E 1.8",
+    "body_type": "SEDÃ",
+    "points": null,
     "year": 1985,
-    "decade": "ANOS 80",
-    "engine": "1.8 4CIL",
     "launch_year": 1982,
-    "drivetrain": "DIANTEIRA",
-    "power": "95 cv",
-    "top_speed": "157 km/h",
-    "zero_to_100": "13,1 s",
-    "displacement": "1.796 cm³",
-    "weight": "1.075 kg",
-    "weight_to_power": "11,3 kg/cv",
+    "end_year": 1996,
+    "decade": "ANOS 80",
+    "specs": {
+        "engine": "1.8 4CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1796,
+        "units_produced": 857810
+    },
+    "stats": {
+        "power": 83,
+        "top_speed": 157,
+        "zero_to_100": 14.5,
+        "fuel_economy": 8.4,
+        "trunk": 510,
+        "production_years": 15,
+        "weight_kg": 1047,
+        "price_brl_2026": 134600,
+        "score": 78
+    },
     "trivia": "O Monza foi um marco no Brasil, trazendo tecnologia, conforto e desempenho para uma nova geração de motoristas, e se tornando um dos sedãs mais respeitados e desejados da década de 80."
 }

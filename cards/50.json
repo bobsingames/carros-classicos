@@ -1,16 +1,31 @@
 {
-    "number": "50/50",
-    "name": "RURAL WILLYS",
-    "year": 1962,
-    "decade": "ANOS 60",
-    "engine": "2.6 6CIL",
-    "launch_year": 1958,
-    "drivetrain": "4X2",
-    "power": "90 cv",
-    "top_speed": "115 km/h",
-    "zero_to_100": "27,0 s",
-    "displacement": "2.638 cm³",
-    "weight": "1.325 kg",
-    "weight_to_power": "14,7 kg/cv",
-    "trivia": "A Rural Willys foi essencial no trabalho e na vida de muitas famílias brasileiras, do campo à cidade."
+    "number": "50/52",
+    "name": "CORSA",
+    "brand": "CHEVROLET",
+    "version": "GSi 1.6 16V",
+    "body_type": "HATCH",
+    "points": null,
+    "year": 1995,
+    "launch_year": 1994,
+    "end_year": 2016,
+    "decade": "ANOS 90",
+    "specs": {
+        "engine": "1.6 16V",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1598,
+        "units_produced": 2900000
+    },
+    "stats": {
+        "power": 108,
+        "top_speed": 195.2,
+        "zero_to_100": 11.04,
+        "fuel_economy": 12.7,
+        "trunk": 260,
+        "production_years": 23,
+        "weight_kg": 945,
+        "price_brl_2026": 168300,
+        "score": 96
+    },
+    "trivia": "O Corsa trouxe linhas arredondadas e injeção eletrônica aos carros de entrada. O GSi, com motor 1.6 16V importado da Hungria e ABS de série, teve só cerca de 2,5 mil unidades."
 }

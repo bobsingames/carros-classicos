@@ -1,16 +1,31 @@
 {
-    "number": "12/50",
+    "number": "12/52",
     "name": "SAVEIRO",
+    "brand": "VOLKSWAGEN",
+    "version": "S 1.6",
+    "body_type": "PICAPE",
+    "points": null,
     "year": 1984,
-    "decade": "ANOS 80",
-    "engine": "1.6 BOXER",
     "launch_year": 1982,
-    "drivetrain": "DIANTEIRA",
-    "power": "66 cv",
-    "top_speed": "141,5 km/h",
-    "zero_to_100": "16,95 s",
-    "displacement": "1.584 cm³",
-    "weight": "832 kg",
-    "weight_to_power": "12,6 kg/cv",
+    "end_year": null,
+    "decade": "ANOS 80",
+    "specs": {
+        "engine": "1.6 BOXER",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1584,
+        "units_produced": 1800000
+    },
+    "stats": {
+        "power": 66,
+        "top_speed": 141.5,
+        "zero_to_100": 16.95,
+        "fuel_economy": 10,
+        "trunk": 870,
+        "production_years": 45,
+        "weight_kg": 832,
+        "price_brl_2026": 74200,
+        "score": 82
+    },
     "trivia": "Lançada em 1982, a Saveiro aproveitava a plataforma da família Gol e inicialmente usava um motor boxer refrigerado a ar."
 }

@@ -3,14 +3,14 @@
     "name": "WILLYS JEEP",
     "year": 1958,
     "decade": "ANOS 50",
-    "engine": "2.2 4CIL",
+    "engine": "2.6 6CIL",
     "launch_year": 1958,
     "drivetrain": "4x4",
-    "power": "72 cv",
+    "power": "90 cv",
     "top_speed": "120 km/h",
     "zero_to_100": "19,0 s",
-    "displacement": "2.199 cm³",
+    "displacement": "2.638 cm³",
     "weight": "1.360 kg",
-    "weight_to_power": "18,9 kg/cv",
+    "weight_to_power": "15,1 kg/cv",
     "trivia": "O Willys Jeep foi um dos veículos mais importantes da história automotiva brasileira. Robusto, confiável e versátil, ajudou a abrir estradas, impulsionou o agro e conquistou aventureiros em todo o país."
 }

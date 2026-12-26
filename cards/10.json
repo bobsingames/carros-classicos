@@ -3,14 +3,14 @@
     "name": "SANTANA",
     "year": 1984,
     "decade": "ANOS 80",
-    "engine": "1.8 AP",
+    "engine": "1.8 (GASOLINA)",
     "launch_year": 1984,
     "drivetrain": "DIANTEIRA",
-    "power": "99 cv",
-    "top_speed": "175 km/h",
-    "zero_to_100": "12,6 s",
+    "power": "85 cv",
+    "top_speed": "167 km/h",
+    "zero_to_100": "13,0 s",
     "displacement": "1.781 cm³",
-    "weight": "1.150 kg",
-    "weight_to_power": "11,6 kg/cv",
-    "trivia": "O Santana foi o primeiro carro da Volkswagen do Brasil a ser desenvolvido especialmente para o mercado nacional e se tornou sinônimo de conforto, robustez e status."
+    "weight": "1.070 kg",
+    "weight_to_power": "12,6 kg/cv",
+    "trivia": "Derivado da segunda geração do Passat europeu, o Santana marcou a entrada da Volkswagen brasileira no segmento de sedãs médios."
 }

@@ -3,14 +3,14 @@
     "name": "ELBA",
     "year": 1986,
     "decade": "ANOS 80",
-    "engine": "1.5 CHT",
+    "engine": "1.5 SEVEL",
     "launch_year": 1986,
     "drivetrain": "DIANTEIRA",
-    "power": "85 cv",
-    "top_speed": "155 km/h",
-    "zero_to_100": "13,8 s",
+    "power": "71 cv",
+    "top_speed": "158 km/h",
+    "zero_to_100": "14,8 s",
     "displacement": "1.498 cm³",
     "weight": "1.010 kg",
-    "weight_to_power": "11,9 kg/cv",
-    "trivia": "A Elba foi a perua mais vendida do Brasil nos anos 80 e 90, conhecida pelo seu espaço interno, robustez e economia, se tornando companheira de famílias, trabalhadores e viajantes em todo o país."
+    "weight_to_power": "14,2 kg/cv",
+    "trivia": "Derivada do Uno, a Elba foi lançada em 1986 e se destacou pelo espaço para bagagem em uma carroceria compacta."
 }

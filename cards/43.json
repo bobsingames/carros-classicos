@@ -3,14 +3,14 @@
     "name": "GURGEL BR-800",
     "year": 1988,
     "decade": "ANOS 80",
-    "engine": "0.8",
+    "engine": "0.8 BOXER",
     "launch_year": 1988,
-    "drivetrain": "DIANTEIRA",
-    "power": "36 cv",
-    "top_speed": "120 km/h",
-    "zero_to_100": "22,0 s",
-    "displacement": "797 cm³",
-    "weight": "730 kg",
-    "weight_to_power": "20,3 kg/cv",
-    "trivia": "O Gurgel BR-800 foi o carro mais popular da marca, com mais de 30 mil unidades produzidas. Reconhecido pelo baixo custo de manutenção e pela resistência, se tornou um símbolo da criatividade e da indústria nacional."
+    "drivetrain": "TRASEIRA",
+    "power": "32 cv",
+    "top_speed": "107,2 km/h",
+    "zero_to_100": "43,43 s",
+    "displacement": "792 cm³",
+    "weight": "634 kg",
+    "weight_to_power": "19,8 kg/cv",
+    "trivia": "O Gurgel BR-800 foi lançado em 1988 com motor dianteiro próprio de dois cilindros e tração traseira. Teve cerca de 4 mil unidades produzidas."
 }

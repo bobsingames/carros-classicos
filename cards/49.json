@@ -3,14 +3,14 @@
     "name": "MAVERICK GT",
     "year": 1974,
     "decade": "ANOS 70",
-    "engine": "4.9 V8",
-    "launch_year": 1974,
+    "engine": "4.9 V8 302",
+    "launch_year": 1973,
     "drivetrain": "TRASEIRA",
     "power": "197 cv",
-    "top_speed": "190 km/h",
-    "zero_to_100": "8,5 s",
-    "displacement": "4.942 cm³",
-    "weight": "1.370 kg",
-    "weight_to_power": "7,0 kg/cv",
-    "trivia": "O Maverick GT foi o primeiro muscle car nacional e até hoje é um ícone de estilo e desempenho."
+    "top_speed": "178 km/h",
+    "zero_to_100": "11,6 s",
+    "displacement": "4.950 cm³",
+    "weight": "1.394 kg",
+    "weight_to_power": "7,1 kg/cv",
+    "trivia": "O Maverick GT estreou no Brasil em 1973 com o V8 Windsor de 302 polegadas cúbicas."
 }

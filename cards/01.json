@@ -2,15 +2,15 @@
     "number": "01/50",
     "name": "FUSCA",
     "year": 1959,
-    "decade": "ANOS 60",    
+    "decade": "ANOS 50",
     "engine": "1.2 L BOXER",
     "launch_year": 1959,
     "drivetrain": "TRASEIRA",
     "power": "36 cv",
-    "top_speed": "115 km/h",
+    "top_speed": "110 km/h",
     "zero_to_100": "29,0 s",
     "displacement": "1.192 cm³",
     "weight": "710 kg",
     "weight_to_power": "19,7 kg/cv",
-    "trivia": "O Fusca foi o carro mais produzido do mundo e se tornou um verdadeiro símbolo do Brasil."
+    "trivia": "O Fusca foi recordista mundial de produção por décadas e se tornou um símbolo do Brasil."
 }

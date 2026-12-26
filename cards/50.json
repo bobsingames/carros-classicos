@@ -3,14 +3,14 @@
     "name": "RURAL WILLYS",
     "year": 1962,
     "decade": "ANOS 60",
-    "engine": "2.6 4CIL",
-    "launch_year": 1962,
+    "engine": "2.6 6CIL",
+    "launch_year": 1958,
     "drivetrain": "4X2",
-    "power": "75 cv",
+    "power": "90 cv",
     "top_speed": "115 km/h",
     "zero_to_100": "27,0 s",
     "displacement": "2.638 cm³",
     "weight": "1.325 kg",
-    "weight_to_power": "17,7 kg/cv",
+    "weight_to_power": "14,7 kg/cv",
     "trivia": "A Rural Willys foi essencial no trabalho e na vida de muitas famílias brasileiras, do campo à cidade."
 }

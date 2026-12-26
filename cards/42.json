@@ -1,10 +1,10 @@
 {
     "number": "42/50",
     "name": "GURGEL X-12",
-    "year": "1987",
+    "year": 1987,
     "decade": "ANOS 80",
-    "engine": "1.6",
-    "launch_year": "1987",
+    "engine": "1.6 BOXER",
+    "launch_year": 1975,
     "drivetrain": "TRASEIRA",
     "power": "54 cv",
     "top_speed": "120 km/h",

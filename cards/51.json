@@ -1,16 +1,16 @@
 {
     "number": "51/51",
     "name": "PARATI",
-    "year": 1979,
-    "decade": "ANOS 70",
-    "engine": "1.6 AP",
-    "launch_year": 1979,
+    "year": 1982,
+    "decade": "ANOS 80",
+    "engine": "1.6 4CIL",
+    "launch_year": 1982,
     "drivetrain": "DIANTEIRA",
-    "power": "70 cv",
-    "top_speed": "140 km/h",
-    "zero_to_100": "14,5 s",
-    "displacement": "1.584 cm³",
+    "power": "81 cv",
+    "top_speed": "157,8 km/h",
+    "zero_to_100": "13,91 s",
+    "displacement": "1.588 cm³",
     "weight": "940 kg",
-    "weight_to_power": "13,4 kg/cv",
-    "trivia": "A Parati foi pioneira entre as peruas compactas no Brasil e se tornou sinônimo de versatilidade e durabilidade."
+    "weight_to_power": "11,6 kg/cv",
+    "trivia": "A Parati foi apresentada em 1982, como linha 1983, para completar a família Gol com uma perua compacta."
 }

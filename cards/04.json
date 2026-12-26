@@ -3,14 +3,14 @@
     "name": "KARMANN-GHIA",
     "year": 1966,
     "decade": "ANOS 60",
-    "engine": "1.5 4CIL",
-    "launch_year": 1966,
+    "engine": "1.2 BOXER",
+    "launch_year": 1962,
     "drivetrain": "TRASEIRA",
-    "power": "65 cv",
-    "top_speed": "160 km/h",
-    "zero_to_100": "16,8 s",
-    "displacement": "1.493 cm³",
-    "weight": "880 kg",
-    "weight_to_power": "13,5 kg/cv",
-    "trivia": "O Karmann-Ghia foi um dos esportivos mais desejados do Brasil, unindo o design italiano de Pininfarina à confiabilidade da engenharia alemã."
+    "power": "36 cv",
+    "top_speed": "118 km/h",
+    "zero_to_100": ">30 s",
+    "displacement": "1.192 cm³",
+    "weight": "820 kg",
+    "weight_to_power": "22,8 kg/cv",
+    "trivia": "Desenhado pelo estúdio italiano Ghia, o Karmann-Ghia combinava uma carroceria esportiva com a mecânica Volkswagen refrigerada a ar."
 }

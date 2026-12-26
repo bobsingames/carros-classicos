@@ -3,14 +3,14 @@
     "name": "PUMA GTE",
     "year": 1976,
     "decade": "ANOS 70",
-    "engine": "1.6 AP",
-    "launch_year": 1976,
+    "engine": "1.6 BOXER",
+    "launch_year": 1970,
     "drivetrain": "TRASEIRA",
-    "power": "105 cv",
-    "top_speed": "185 km/h",
-    "zero_to_100": "10,9 s",
+    "power": "70 cv",
+    "top_speed": "160 km/h",
+    "zero_to_100": "10,5 s",
     "displacement": "1.584 cm³",
-    "weight": "970 kg",
-    "weight_to_power": "9,2 kg/cv",
-    "trivia": "O Puma GTE foi a versão mais esportiva do Puma, destacando-se pelo visual marcante, desempenho superior e pelo inconfundível ronco, se tornando um dos carros nacionais mais desejados da década de 70."
+    "weight": "750 kg",
+    "weight_to_power": "10,7 kg/cv",
+    "trivia": "O Puma GTE usava carroceria de fibra de vidro e motor Volkswagen boxer refrigerado a ar."
 }

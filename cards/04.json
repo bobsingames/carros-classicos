@@ -1,0 +1,16 @@
+{
+    "number": "04/50",
+    "name": "KARMANN-GHIA",
+    "year": 1966,
+    "decade": "ANOS 60",
+    "engine": "1.5 4CIL",
+    "launch_year": 1966,
+    "drivetrain": "TRASEIRA",
+    "power": "65 cv",
+    "top_speed": "160 km/h",
+    "zero_to_100": "16,8 s",
+    "displacement": "1.493 cm³",
+    "weight": "880 kg",
+    "weight_to_power": "13,5 kg/cv",
+    "trivia": "O Karmann-Ghia foi um dos esportivos mais desejados do Brasil, unindo o design italiano de Pininfarina à confiabilidade da engenharia alemã."
+}

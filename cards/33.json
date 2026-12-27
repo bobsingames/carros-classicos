@@ -1,31 +1,31 @@
 {
-    "number": "33/52",
-    "name": "UNO TURBO",
-    "brand": "FIAT",
-    "version": "1.4 TURBO",
+    "number": "33/65",
+    "name": "ESCORT XR3",
+    "brand": "FORD",
+    "version": "XR3 1.6",
     "body_type": "HATCH",
-    "points": null,
-    "year": 1994,
-    "launch_year": 1984,
-    "end_year": 2021,
-    "decade": "ANOS 90",
+    "points": 5,
+    "year": 1986,
+    "launch_year": 1983,
+    "end_year": 2003,
+    "decade": "ANOS 80",
     "specs": {
-        "engine": "1.4 TURBO",
-        "fuel": "GASOLINA",
+        "engine": "1.6 CHT",
+        "fuel": "ÁLCOOL",
         "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1372,
-        "units_produced": 1801
+        "displacement_cm3": 1555,
+        "units_produced": "N/D"
     },
     "stats": {
-        "power": 118,
-        "top_speed": 192.6,
-        "zero_to_100": 8.96,
-        "fuel_economy": 8.8,
-        "trunk": 290,
-        "production_years": 38,
-        "weight_kg": 975,
-        "price_brl_2026": 192500,
-        "score": 94
+        "power": 82.9,
+        "top_speed": 162.3,
+        "zero_to_100": 13.45,
+        "fuel_economy": 7.96,
+        "trunk": 305,
+        "production_years": 21,
+        "weight_kg": 936,
+        "price_brl_2026": 142400,
+        "score": 71
     },
-    "trivia": "O Uno Turbo foi o primeiro carro nacional com motor turbo de fábrica, trazendo desempenho, tecnologia e um visual exclusivo, e se tornou um ícone entre os entusiastas na década de 90."
+    "trivia": "O Escort XR3 foi um dos esportivos mais desejados dos anos 80 no Brasil, combinando desempenho, design marcante e um visual que até hoje é símbolo de estilo e personalidade."
 }

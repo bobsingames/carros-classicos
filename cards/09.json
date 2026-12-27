@@ -1,10 +1,10 @@
 {
-    "number": "09/52",
+    "number": "09/65",
     "name": "GOL GTI",
     "brand": "VOLKSWAGEN",
     "version": "GTI 2.0",
     "body_type": "HATCH",
-    "points": null,
+    "points": 5,
     "year": 1992,
     "launch_year": 1980,
     "end_year": 2022,
@@ -25,7 +25,7 @@
         "production_years": 43,
         "weight_kg": 1025,
         "price_brl_2026": 252600,
-        "score": 98
+        "score": 91
     },
     "trivia": "O Gol GTI foi o primeiro carro nacional com injeção eletrônica e se tornou um verdadeiro símbolo de performance e esportividade no Brasil."
 }

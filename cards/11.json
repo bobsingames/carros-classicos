@@ -1,10 +1,10 @@
 {
-    "number": "11/52",
+    "number": "11/65",
     "name": "PARATI",
     "brand": "VOLKSWAGEN",
     "version": "LS 1.6",
     "body_type": "PERUA",
-    "points": null,
+    "points": 5,
     "year": 1986,
     "launch_year": 1982,
     "end_year": 2012,
@@ -25,7 +25,7 @@
         "production_years": 31,
         "weight_kg": 922,
         "price_brl_2026": 118600,
-        "score": 93
+        "score": 88
     },
     "trivia": "A Parati se tornou um sucesso no Brasil por unir o conforto de um carro de passeio com o amplo espaço de uma perua, sendo a escolha de milhares de famílias, trabalhadores e aventureiros."
 }

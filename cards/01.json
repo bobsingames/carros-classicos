@@ -1,10 +1,10 @@
 {
-    "number": "01/52",
+    "number": "01/65",
     "name": "FUSCA",
     "brand": "VOLKSWAGEN",
     "version": "1200",
     "body_type": "SEDÃ",
-    "points": null,
+    "points": 1,
     "year": 1959,
     "launch_year": 1959,
     "end_year": 1996,
@@ -25,7 +25,7 @@
         "production_years": 38,
         "weight_kg": 730,
         "price_brl_2026": 90000,
-        "score": 57
+        "score": 47
     },
     "trivia": "O Fusca foi recordista mundial de produção por décadas e se tornou um símbolo do Brasil."
 }

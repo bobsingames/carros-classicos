@@ -1,31 +1,31 @@
 {
-    "number": "31/52",
-    "name": "FIAT 147",
-    "brand": "FIAT",
-    "version": "L 1050",
-    "body_type": "HATCH",
-    "points": null,
-    "year": 1976,
-    "launch_year": 1976,
-    "end_year": 1986,
-    "decade": "ANOS 70",
+    "number": "31/65",
+    "name": "BELINA II",
+    "brand": "FORD",
+    "version": "L 1.6",
+    "body_type": "PERUA",
+    "points": 1,
+    "year": 1984,
+    "launch_year": 1977,
+    "end_year": 1991,
+    "decade": "ANOS 80",
     "specs": {
-        "engine": "1.05 4CIL",
+        "engine": "1.6",
         "fuel": "GASOLINA",
         "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1048,
-        "units_produced": 709230
+        "displacement_cm3": 1555,
+        "units_produced": 298068
     },
     "stats": {
-        "power": 55,
-        "top_speed": 136,
-        "zero_to_100": 19.4,
-        "fuel_economy": 12.3,
-        "trunk": 350,
-        "production_years": 11,
-        "weight_kg": 780,
-        "price_brl_2026": 46500,
-        "score": 45
+        "power": 62.7,
+        "top_speed": 148,
+        "zero_to_100": 19,
+        "fuel_economy": 7,
+        "trunk": 569,
+        "production_years": 15,
+        "weight_kg": 1050,
+        "price_brl_2026": 125700,
+        "score": 56
     },
-    "trivia": "O Fiat 147 foi o primeiro carro da Fiat produzido no Brasil e, em 1979, o primeiro a álcool feito em série no país. Era conhecido pelo baixo consumo e pela manutenção simples."
+    "trivia": "A Belina II chegou no fim de 1977, junto com a nova linha Corcel. Em um dos primeiros testes contra a Caravan e a Variant II, em 1978, foi considerada a mais econômica das três."
 }

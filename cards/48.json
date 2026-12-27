@@ -1,31 +1,31 @@
 {
-    "number": "48/52",
-    "name": "GOL GTS",
-    "brand": "VOLKSWAGEN",
-    "version": "GTS 1.8",
+    "number": "48/65",
+    "name": "PALIO",
+    "brand": "FIAT",
+    "version": "1.6 16V",
     "body_type": "HATCH",
-    "points": null,
-    "year": 1988,
-    "launch_year": 1980,
-    "end_year": 2022,
-    "decade": "ANOS 80",
+    "points": 3,
+    "year": 1996,
+    "launch_year": 1996,
+    "end_year": 2018,
+    "decade": "ANOS 90",
     "specs": {
-        "engine": "1.8 AP",
-        "fuel": "ÁLCOOL",
+        "engine": "1.6 16V",
+        "fuel": "GASOLINA",
         "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1781,
+        "displacement_cm3": 1580,
         "units_produced": "N/D"
     },
     "stats": {
-        "power": 99,
-        "top_speed": 168,
-        "zero_to_100": 10.65,
-        "fuel_economy": 6.4,
-        "trunk": 273,
-        "production_years": 43,
-        "weight_kg": 940,
-        "price_brl_2026": 190000,
-        "score": 99
+        "power": 106,
+        "top_speed": 182.5,
+        "zero_to_100": 11.01,
+        "fuel_economy": 10,
+        "trunk": 280,
+        "production_years": 23,
+        "weight_kg": 986,
+        "price_brl_2026": 109800,
+        "score": 85
     },
-    "trivia": "O Gol GTS foi a versão esportiva do Gol antes da chegada do lendário GTI."
+    "trivia": "Projetado para mercados emergentes, o Palio foi lançado no Brasil em abril de 1996. Com motor 1.6 16V, acelerava melhor que o Corsa GSi no teste da Quatro Rodas."
 }

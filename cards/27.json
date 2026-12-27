@@ -1,31 +1,31 @@
 {
-    "number": "27/52",
-    "name": "ESCORT XR3",
+    "number": "27/65",
+    "name": "MAVERICK",
     "brand": "FORD",
-    "version": "XR3 1.6",
-    "body_type": "HATCH",
-    "points": null,
-    "year": 1986,
-    "launch_year": 1983,
-    "end_year": 2003,
-    "decade": "ANOS 80",
+    "version": "SUPER 3.0",
+    "body_type": "CUPÊ",
+    "points": 1,
+    "year": 1974,
+    "launch_year": 1973,
+    "end_year": 1979,
+    "decade": "ANOS 70",
     "specs": {
-        "engine": "1.6 CHT",
-        "fuel": "ÁLCOOL",
-        "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1555,
-        "units_produced": "N/D"
+        "engine": "3.0 6CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 3014,
+        "units_produced": 108106
     },
     "stats": {
-        "power": 82.9,
-        "top_speed": 162.3,
-        "zero_to_100": 13.45,
-        "fuel_economy": 7.96,
-        "trunk": 305,
-        "production_years": 21,
-        "weight_kg": 936,
-        "price_brl_2026": 142400,
-        "score": 77
+        "power": 112,
+        "top_speed": 148.1,
+        "zero_to_100": 20.8,
+        "fuel_economy": 5,
+        "trunk": 417,
+        "production_years": 7,
+        "weight_kg": 1372,
+        "price_brl_2026": 95500,
+        "score": 31
     },
-    "trivia": "O Escort XR3 foi um dos esportivos mais desejados dos anos 80 no Brasil, combinando desempenho, design marcante e um visual que até hoje é símbolo de estilo e personalidade."
+    "trivia": "Lançado em 1973 para enfrentar o Opala, o Maverick de seis cilindros usava um motor de origem Willys. A crítica da época dizia que andava como um quatro e bebia como um oito."
 }

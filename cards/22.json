@@ -1,10 +1,10 @@
 {
-    "number": "22/52",
+    "number": "22/65",
     "name": "D20",
     "brand": "CHEVROLET",
     "version": "CABINE SIMPLES 3.9",
     "body_type": "PICAPE",
-    "points": null,
+    "points": 1,
     "year": 1985,
     "launch_year": 1985,
     "end_year": 1996,
@@ -25,7 +25,7 @@
         "production_years": 12,
         "weight_kg": 2086,
         "price_brl_2026": 176400,
-        "score": 75
+        "score": 67
     },
     "trivia": "A D20 se tornou um símbolo de trabalho, resistência e versatilidade no Brasil, conquistando o campo, a cidade e o coração de milhares de brasileiros ao longo de décadas."
 }

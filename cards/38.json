@@ -1,31 +1,31 @@
 {
-    "number": "38/52",
-    "name": "PUMA GT",
-    "brand": "PUMA",
-    "version": "1600",
-    "body_type": "CUPÊ",
-    "points": null,
-    "year": 1970,
-    "launch_year": 1967,
-    "end_year": 1970,
-    "decade": "ANOS 70",
+    "number": "38/65",
+    "name": "FORD KA",
+    "brand": "FORD",
+    "version": "1.0",
+    "body_type": "HATCH",
+    "points": 1,
+    "year": 1997,
+    "launch_year": 1997,
+    "end_year": 2021,
+    "decade": "ANOS 90",
     "specs": {
-        "engine": "1.6 BOXER",
+        "engine": "1.0",
         "fuel": "GASOLINA",
-        "drivetrain": "TRASEIRA",
-        "displacement_cm3": 1584,
-        "units_produced": 423
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 999,
+        "units_produced": 1200000
     },
     "stats": {
-        "power": 70,
-        "top_speed": 165.9,
-        "zero_to_100": 14.0,
-        "fuel_economy": 11,
-        "trunk": 50,
-        "production_years": 4,
-        "weight_kg": 700,
-        "price_brl_2026": 122800,
-        "score": 55
+        "power": 53.5,
+        "top_speed": 141.4,
+        "zero_to_100": 19.83,
+        "fuel_economy": 13.63,
+        "trunk": 186,
+        "production_years": 25,
+        "weight_kg": 866,
+        "price_brl_2026": 61900,
+        "score": 53
     },
-    "trivia": "O Puma GT foi um dos esportivos mais icônicos já produzidos no Brasil, combinando design arrojado, leveza e uma dirigibilidade que conquistou gerações. Um verdadeiro símbolo da paixão por carros."
+    "trivia": "Lançado no Brasil em 1997, o Ka inaugurou aqui o estilo New Edge, de linhas arredondadas e cortes marcados, que depois chegou ao Fiesta e ao Focus. O 1.0 se destacou pelo baixo consumo."
 }

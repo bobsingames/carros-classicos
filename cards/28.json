@@ -1,31 +1,31 @@
 {
-    "number": "28/52",
-    "name": "F-1000",
+    "number": "28/65",
+    "name": "MAVERICK GT",
     "brand": "FORD",
-    "version": "SUPER SÉRIE 3.9",
-    "body_type": "PICAPE",
-    "points": null,
-    "year": 1985,
-    "launch_year": 1979,
-    "end_year": 1998,
-    "decade": "ANOS 80",
+    "version": "GT 5.0 V8",
+    "body_type": "CUPÊ",
+    "points": 3,
+    "year": 1974,
+    "launch_year": 1973,
+    "end_year": 1979,
+    "decade": "ANOS 70",
     "specs": {
-        "engine": "3.9 DIESEL 4CIL",
-        "fuel": "DIESEL",
+        "engine": "5.0 V8 302",
+        "fuel": "GASOLINA",
         "drivetrain": "TRASEIRA",
-        "displacement_cm3": 3922,
-        "units_produced": "N/D"
+        "displacement_cm3": 4942,
+        "units_produced": 10573
     },
     "stats": {
-        "power": 86.4,
-        "top_speed": 119.6,
-        "zero_to_100": 32.19,
-        "fuel_economy": 12.9,
-        "trunk": 1100,
-        "production_years": 20,
-        "weight_kg": 2010,
-        "price_brl_2026": 199100,
-        "score": 84
+        "power": 197,
+        "top_speed": 178,
+        "zero_to_100": 11.6,
+        "fuel_economy": 4.5,
+        "trunk": 417,
+        "production_years": 7,
+        "weight_kg": 1394,
+        "price_brl_2026": 120800,
+        "score": 65
     },
-    "trivia": "A F-1000 se tornou sinônimo de força e confiabilidade no campo e na cidade, sendo uma das picapes mais queridas e respeitadas da história do Brasil, ainda presente nas estradas até hoje."
+    "trivia": "O Maverick GT estreou no Brasil em 1973 com o V8 Windsor de 302 polegadas cúbicas."
 }

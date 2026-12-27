@@ -1,0 +1,31 @@
+{
+    "number": "53/65",
+    "name": "PUMA GTE",
+    "brand": "PUMA",
+    "version": "1600",
+    "body_type": "CUPÊ",
+    "points": 3,
+    "year": 1976,
+    "launch_year": 1970,
+    "end_year": 1980,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "1.6 BOXER",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 1584,
+        "units_produced": 8705
+    },
+    "stats": {
+        "power": 70,
+        "top_speed": 158,
+        "zero_to_100": 16.7,
+        "fuel_economy": 11,
+        "trunk": 50,
+        "production_years": 11,
+        "weight_kg": 785,
+        "price_brl_2026": 136400,
+        "score": 52
+    },
+    "trivia": "O Puma GTE usava carroceria de fibra de vidro e motor Volkswagen boxer refrigerado a ar."
+}

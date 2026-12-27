@@ -1,31 +1,31 @@
 {
-    "number": "52/52",
-    "name": "ASTRA",
-    "brand": "CHEVROLET",
-    "version": "GSi 2.0 16V",
+    "number": "52/65",
+    "name": "TIPO",
+    "brand": "FIAT",
+    "version": "1.6 i.e.",
     "body_type": "HATCH",
-    "points": null,
-    "year": 2003,
-    "launch_year": 1998,
-    "end_year": 2011,
-    "decade": "ANOS 00",
+    "points": 1,
+    "year": 1993,
+    "launch_year": 1993,
+    "end_year": 1997,
+    "decade": "ANOS 90",
     "specs": {
-        "engine": "2.0 16V",
+        "engine": "1.6",
         "fuel": "GASOLINA",
         "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1998,
-        "units_produced": 615000
+        "displacement_cm3": 1580,
+        "units_produced": 178652
     },
     "stats": {
-        "power": 136,
-        "top_speed": 201,
-        "zero_to_100": 10.9,
-        "fuel_economy": 6.9,
-        "trunk": 370,
-        "production_years": 14,
-        "weight_kg": 1180,
-        "price_brl_2026": 149200,
-        "score": 86
+        "power": 82,
+        "top_speed": 161,
+        "zero_to_100": 15,
+        "fuel_economy": 9.41,
+        "trunk": 246,
+        "production_years": 5,
+        "weight_kg": 1130,
+        "price_brl_2026": 118100,
+        "score": 40
     },
-    "trivia": "Produzido em São Caetano do Sul a partir de 1998, o Astra foi o sucessor do Kadett. O GSi trazia motor 2.0 16V de 136 cv, rodas de 16 polegadas e freios a disco nas quatro rodas."
+    "trivia": "Importado da Itália a partir de 1993, o Tipo foi um fenômeno: em janeiro de 1995 chegou a vender mais que o Gol. Depois passou a ser feito em Betim, onde saiu de linha em 1997."
 }

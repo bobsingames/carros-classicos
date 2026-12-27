@@ -1,10 +1,10 @@
 {
-    "number": "10/52",
+    "number": "10/65",
     "name": "SANTANA",
     "brand": "VOLKSWAGEN",
     "version": "CS 1.8",
     "body_type": "SEDÃ",
-    "points": null,
+    "points": 3,
     "year": 1984,
     "launch_year": 1984,
     "end_year": 2006,
@@ -25,7 +25,7 @@
         "production_years": 23,
         "weight_kg": 1070,
         "price_brl_2026": 128900,
-        "score": 92
+        "score": 86
     },
     "trivia": "Derivado da segunda geração do Passat europeu, o Santana marcou a entrada da Volkswagen brasileira no segmento de sedãs médios."
 }

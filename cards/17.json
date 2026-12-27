@@ -1,10 +1,10 @@
 {
-    "number": "17/52",
+    "number": "17/65",
     "name": "CHEVETTE",
     "brand": "CHEVROLET",
     "version": "1.4",
     "body_type": "SEDÃ",
-    "points": null,
+    "points": 1,
     "year": 1973,
     "launch_year": 1973,
     "end_year": 1993,
@@ -25,7 +25,7 @@
         "production_years": 21,
         "weight_kg": 880,
         "price_brl_2026": 66100,
-        "score": 63
+        "score": 58
     },
     "trivia": "O Chevette foi um dos carros mais populares do Brasil, conhecido pela economia, manutenção acessível e pela durabilidade que o transformou em companheiro de gerações dentro e fora da cidade."
 }

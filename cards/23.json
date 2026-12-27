@@ -1,31 +1,31 @@
 {
-    "number": "23/52",
-    "name": "MAVERICK",
-    "brand": "FORD",
-    "version": "SUPER 3.0",
-    "body_type": "CUPÊ",
-    "points": null,
-    "year": 1974,
-    "launch_year": 1973,
-    "end_year": 1979,
-    "decade": "ANOS 70",
+    "number": "23/65",
+    "name": "CHEVY 500",
+    "brand": "CHEVROLET",
+    "version": "SL 1.6",
+    "body_type": "PICAPE",
+    "points": 1,
+    "year": 1984,
+    "launch_year": 1983,
+    "end_year": 1995,
+    "decade": "ANOS 80",
     "specs": {
-        "engine": "3.0 6CIL",
-        "fuel": "GASOLINA",
+        "engine": "1.6",
+        "fuel": "ÁLCOOL",
         "drivetrain": "TRASEIRA",
-        "displacement_cm3": 3014,
-        "units_produced": 108106
+        "displacement_cm3": 1599,
+        "units_produced": "N/D"
     },
     "stats": {
-        "power": 112,
-        "top_speed": 148.1,
-        "zero_to_100": 20.8,
-        "fuel_economy": 5,
-        "trunk": 417,
-        "production_years": 7,
-        "weight_kg": 1372,
-        "price_brl_2026": 95500,
-        "score": 31
+        "power": 72,
+        "top_speed": 143,
+        "zero_to_100": 18.48,
+        "fuel_economy": 7,
+        "trunk": 765,
+        "production_years": 13,
+        "weight_kg": 910,
+        "price_brl_2026": 69700,
+        "score": 51
     },
-    "trivia": "Lançado em 1973 para enfrentar o Opala, o Maverick de seis cilindros usava um motor de origem Willys. A crítica da época dizia que andava como um quatro e bebia como um oito."
+    "trivia": "Derivada do Chevette, a Chevy 500 chegou no fim de 1983 como a única picape leve nacional com tração traseira. O nome fazia alusão à capacidade de carga de 500 kg."
 }

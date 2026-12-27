@@ -1,31 +1,31 @@
 {
-    "number": "34/52",
-    "name": "TEMPRA TURBO",
-    "brand": "FIAT",
-    "version": "2.0 8V TURBO",
-    "body_type": "SEDÃ",
-    "points": null,
-    "year": 1995,
-    "launch_year": 1991,
-    "end_year": 1998,
-    "decade": "ANOS 90",
+    "number": "34/65",
+    "name": "PAMPA",
+    "brand": "FORD",
+    "version": "L 1.6",
+    "body_type": "PICAPE",
+    "points": 3,
+    "year": 1984,
+    "launch_year": 1982,
+    "end_year": 1997,
+    "decade": "ANOS 80",
     "specs": {
-        "engine": "2.0 8V TURBO",
+        "engine": "1.6",
         "fuel": "GASOLINA",
         "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1995,
-        "units_produced": "N/D"
+        "displacement_cm3": 1555,
+        "units_produced": 380000
     },
     "stats": {
-        "power": 165,
-        "top_speed": 212.8,
-        "zero_to_100": 8.23,
-        "fuel_economy": 8.3,
-        "trunk": 500,
-        "production_years": 8,
-        "weight_kg": 1275,
-        "price_brl_2026": 279900,
-        "score": 80
+        "power": 62.7,
+        "top_speed": 139.2,
+        "zero_to_100": 19.32,
+        "fuel_economy": 9.3,
+        "trunk": 840,
+        "production_years": 16,
+        "weight_kg": 1018,
+        "price_brl_2026": 81300,
+        "score": 62
     },
-    "trivia": "O Tempra Turbo foi o sedã mais rápido do Brasil em sua época, combinando performance, conforto e tecnologia, e se tornou um verdadeiro sonho de consumo entre os apaixonados por carros na década de 90."
+    "trivia": "Derivada da Belina, a Pampa foi lançada em 1982 e chegou a oferecer tração 4x4 como opcional. Passou de 380 mil unidades até sair de linha, em 1997."
 }

@@ -1,31 +1,31 @@
 {
-    "number": "36/52",
-    "name": "ELBA",
-    "brand": "FIAT",
-    "version": "CS 1.5",
-    "body_type": "PERUA",
-    "points": null,
-    "year": 1986,
-    "launch_year": 1986,
-    "end_year": 1996,
-    "decade": "ANOS 80",
+    "number": "36/65",
+    "name": "GALAXIE",
+    "brand": "FORD",
+    "version": "500 4.5",
+    "body_type": "SEDÃ",
+    "points": 3,
+    "year": 1967,
+    "launch_year": 1967,
+    "end_year": 1983,
+    "decade": "ANOS 60",
     "specs": {
-        "engine": "1.5 SEVEL",
-        "fuel": "ÁLCOOL",
-        "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1498,
-        "units_produced": 150286
+        "engine": "4.5 V8 272",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 4458,
+        "units_produced": 77850
     },
     "stats": {
-        "power": 71.4,
-        "top_speed": 160,
-        "zero_to_100": 14.8,
-        "fuel_economy": 8,
-        "trunk": 610,
-        "production_years": 11,
-        "weight_kg": 912,
-        "price_brl_2026": 80600,
-        "score": 67
+        "power": 164,
+        "top_speed": 155,
+        "zero_to_100": 14.9,
+        "fuel_economy": 4,
+        "trunk": 400,
+        "production_years": 17,
+        "weight_kg": 1780,
+        "price_brl_2026": 145000,
+        "score": 68
     },
-    "trivia": "Derivada do Uno, a Elba foi lançada em 1986 e se destacou pelo espaço para bagagem em uma carroceria compacta."
+    "trivia": "O Galaxie foi o carro mais luxuoso da Ford no Brasil, símbolo de status e sofisticação nos anos 60, sendo escolhido por políticos, empresários e grandes personalidades da época."
 }

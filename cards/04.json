@@ -1,10 +1,10 @@
 {
-    "number": "04/52",
+    "number": "04/65",
     "name": "KARMANN-GHIA",
     "brand": "VOLKSWAGEN",
     "version": "1200",
     "body_type": "CUPÊ",
-    "points": null,
+    "points": 1,
     "year": 1966,
     "launch_year": 1962,
     "end_year": 1971,

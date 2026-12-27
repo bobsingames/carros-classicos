@@ -1,10 +1,10 @@
 {
-    "number": "03/52",
+    "number": "03/65",
     "name": "BRASÍLIA",
     "brand": "VOLKSWAGEN",
     "version": "1600",
     "body_type": "HATCH",
-    "points": null,
+    "points": 1,
     "year": 1973,
     "launch_year": 1973,
     "end_year": 1982,
@@ -25,7 +25,7 @@
         "production_years": 10,
         "weight_kg": 894,
         "price_brl_2026": 64900,
-        "score": 37
+        "score": 36
     },
     "trivia": "A Brasília foi desenvolvida no Brasil sobre a base mecânica do Fusca e se destacou pelo aproveitamento do espaço interno."
 }

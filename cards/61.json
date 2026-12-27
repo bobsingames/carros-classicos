@@ -1,0 +1,31 @@
+{
+    "number": "61/65",
+    "name": "RURAL WILLYS",
+    "brand": "WILLYS",
+    "version": "2.6 4X2",
+    "body_type": "PERUA",
+    "points": 1,
+    "year": 1963,
+    "launch_year": 1958,
+    "end_year": 1977,
+    "decade": "ANOS 60",
+    "specs": {
+        "engine": "2.6 6CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 2638,
+        "units_produced": 182000
+    },
+    "stats": {
+        "power": 90,
+        "top_speed": 117,
+        "zero_to_100": 21.5,
+        "fuel_economy": "N/D",
+        "trunk": "N/D",
+        "production_years": 20,
+        "weight_kg": 1325,
+        "price_brl_2026": 91600,
+        "score": 49
+    },
+    "trivia": "A Rural Willys foi essencial no trabalho e na vida de muitas famílias brasileiras, do campo à cidade."
+}

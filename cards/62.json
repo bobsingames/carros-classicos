@@ -1,0 +1,31 @@
+{
+    "number": "62/65",
+    "name": "SIMCA CHAMBORD",
+    "brand": "SIMCA",
+    "version": "2.4 V8",
+    "body_type": "SEDÃ",
+    "points": 1,
+    "year": 1960,
+    "launch_year": 1959,
+    "end_year": 1967,
+    "decade": "ANOS 60",
+    "specs": {
+        "engine": "2.4 V8",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 2351,
+        "units_produced": 42910
+    },
+    "stats": {
+        "power": 84,
+        "top_speed": 135,
+        "zero_to_100": 26.7,
+        "fuel_economy": "N/D",
+        "trunk": 500,
+        "production_years": 9,
+        "weight_kg": 1215,
+        "price_brl_2026": 182900,
+        "score": 35
+    },
+    "trivia": "O Simca Chambord foi um dos carros mais luxuosos e desejados do Brasil nos anos 60, combinando design elegante, conforto e desempenho, e se tornou símbolo de status e bom gosto de toda uma geração."
+}

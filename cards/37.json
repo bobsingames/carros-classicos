@@ -1,31 +1,31 @@
 {
-    "number": "37/52",
-    "name": "MAREA TURBO",
-    "brand": "FIAT",
-    "version": "2.0 20V TURBO",
+    "number": "37/65",
+    "name": "LANDAU",
+    "brand": "FORD",
+    "version": "5.0 V8",
     "body_type": "SEDÃ",
-    "points": null,
-    "year": 1998,
-    "launch_year": 1998,
-    "end_year": 2007,
-    "decade": "ANOS 90",
+    "points": 5,
+    "year": 1976,
+    "launch_year": 1971,
+    "end_year": 1983,
+    "decade": "ANOS 70",
     "specs": {
-        "engine": "2.0 20V TURBO",
+        "engine": "5.0 V8 302",
         "fuel": "GASOLINA",
-        "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1998,
-        "units_produced": 2690
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 4942,
+        "units_produced": "N/D"
     },
     "stats": {
-        "power": 182,
-        "top_speed": 219,
-        "zero_to_100": 8.12,
-        "fuel_economy": 8.8,
-        "trunk": 430,
-        "production_years": 10,
-        "weight_kg": 1310,
-        "price_brl_2026": 204600,
-        "score": 79
+        "power": 199,
+        "top_speed": 158,
+        "zero_to_100": 14.0,
+        "fuel_economy": 4,
+        "trunk": 400,
+        "production_years": 13,
+        "weight_kg": 1838,
+        "price_brl_2026": 184600,
+        "score": 64
     },
-    "trivia": "O Marea Turbo foi o primeiro sedã nacional com motor 20V turbo, unindo desempenho de esportivo, conforto de alto nível e um design que conquistou uma geração de brasileiros."
+    "trivia": "O Landau foi o modelo mais luxuoso da Ford no Brasil, sinônimo de status e sofisticação, muito utilizado por políticos, empresários e grandes personalidades na década de 70."
 }

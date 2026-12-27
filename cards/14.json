@@ -1,10 +1,10 @@
 {
-    "number": "14/52",
+    "number": "14/65",
     "name": "OPALA",
     "brand": "CHEVROLET",
     "version": "COMODORO 4.1",
     "body_type": "CUPÊ",
-    "points": null,
+    "points": 1,
     "year": 1980,
     "launch_year": 1968,
     "end_year": 1992,
@@ -25,7 +25,7 @@
         "production_years": 25,
         "weight_kg": 1310,
         "price_brl_2026": 153100,
-        "score": 100
+        "score": 93
     },
     "trivia": "O Opala foi um dos carros mais desejados do Brasil, sinônimo de resistência, desempenho e status, e somou 1 milhão de unidades em 24 anos de história."
 }

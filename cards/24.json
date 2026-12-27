@@ -1,31 +1,31 @@
 {
-    "number": "24/52",
-    "name": "CORCEL",
-    "brand": "FORD",
-    "version": "SEDÃ 1.3",
-    "body_type": "SEDÃ",
-    "points": null,
-    "year": 1970,
-    "launch_year": 1968,
-    "end_year": 1977,
-    "decade": "ANOS 70",
+    "number": "24/65",
+    "name": "CORSA",
+    "brand": "CHEVROLET",
+    "version": "GSi 1.6 16V",
+    "body_type": "HATCH",
+    "points": 3,
+    "year": 1995,
+    "launch_year": 1994,
+    "end_year": 2016,
+    "decade": "ANOS 90",
     "specs": {
-        "engine": "1.3 4CIL",
+        "engine": "1.6 16V",
         "fuel": "GASOLINA",
         "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1289,
-        "units_produced": 650000
+        "displacement_cm3": 1598,
+        "units_produced": 2900000
     },
     "stats": {
-        "power": 68,
-        "top_speed": 129.1,
-        "zero_to_100": 23.6,
-        "fuel_economy": 10,
-        "trunk": 380,
-        "production_years": 10,
-        "weight_kg": 944,
-        "price_brl_2026": 84000,
-        "score": 41
+        "power": 108,
+        "top_speed": 195.2,
+        "zero_to_100": 11.04,
+        "fuel_economy": 12.7,
+        "trunk": 260,
+        "production_years": 23,
+        "weight_kg": 945,
+        "price_brl_2026": 168300,
+        "score": 92
     },
-    "trivia": "O Corcel nasceu de um projeto da Willys em parceria com a Renault e chegou ao mercado pela Ford em 1968."
+    "trivia": "O Corsa trouxe linhas arredondadas e injeção eletrônica aos carros de entrada. O GSi, com motor 1.6 16V importado da Hungria e ABS de série, teve só cerca de 2,5 mil unidades."
 }

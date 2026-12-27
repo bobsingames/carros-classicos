@@ -1,0 +1,31 @@
+{
+    "number": "63/65",
+    "name": "DKW-VEMAG BELCAR",
+    "brand": "DKW-VEMAG",
+    "version": "1000",
+    "body_type": "SEDÃ",
+    "points": 1,
+    "year": 1961,
+    "launch_year": 1958,
+    "end_year": 1967,
+    "decade": "ANOS 60",
+    "specs": {
+        "engine": "1.0 2T 3CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 981,
+        "units_produced": 51072
+    },
+    "stats": {
+        "power": 50,
+        "top_speed": 124.8,
+        "zero_to_100": 31.3,
+        "fuel_economy": 6.7,
+        "trunk": "N/D",
+        "production_years": 10,
+        "weight_kg": 940,
+        "price_brl_2026": 119900,
+        "score": 32
+    },
+    "trivia": "O DKW-Vemag Belcar foi um marco da indústria brasileira, unindo a engenharia alemã da DKW com a produção nacional da Vemag. Tornou-se símbolo de elegância, durabilidade e confiança nas décadas de 50 e 60."
+}

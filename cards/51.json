@@ -1,31 +1,31 @@
 {
-    "number": "51/52",
-    "name": "VECTRA",
-    "brand": "CHEVROLET",
-    "version": "GSi 2.0 16V",
+    "number": "51/65",
+    "name": "OGGI CSS",
+    "brand": "FIAT",
+    "version": "CSS 1.4",
     "body_type": "SEDÃ",
-    "points": null,
-    "year": 1994,
-    "launch_year": 1993,
-    "end_year": 2011,
-    "decade": "ANOS 90",
+    "points": 1,
+    "year": 1984,
+    "launch_year": 1983,
+    "end_year": 1985,
+    "decade": "ANOS 80",
     "specs": {
-        "engine": "2.0 16V",
-        "fuel": "GASOLINA",
+        "engine": "1.4",
+        "fuel": "ÁLCOOL",
         "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1998,
-        "units_produced": 540000
+        "displacement_cm3": 1415,
+        "units_produced": 300
     },
     "stats": {
-        "power": 150,
-        "top_speed": 207.7,
-        "zero_to_100": 9.22,
-        "fuel_economy": 10.67,
-        "trunk": 388,
-        "production_years": 19,
-        "weight_kg": 1235,
-        "price_brl_2026": 277700,
-        "score": 97
+        "power": 78,
+        "top_speed": 155,
+        "zero_to_100": 15,
+        "fuel_economy": 8.2,
+        "trunk": 440,
+        "production_years": 3,
+        "weight_kg": 810,
+        "price_brl_2026": 121300,
+        "score": 43
     },
-    "trivia": "Na estreia, o Vectra GSi foi o carro nacional mais rápido e veloz já testado pela Quatro Rodas: 9,22 segundos no 0-100 e 207,7 km/h de máxima."
+    "trivia": "Só 300 Oggi CSS foram feitos, todos pretos com filetes vermelhos, para homologar o carro no Campeonato Brasileiro de Marcas e Pilotos. A sigla vem de Comfort Super Sport."
 }

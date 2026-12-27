@@ -1,0 +1,31 @@
+{
+    "number": "59/65",
+    "name": "DODGE CHARGER R/T",
+    "brand": "DODGE",
+    "version": "R/T 5.2 V8",
+    "body_type": "CUPÊ",
+    "points": 5,
+    "year": 1971,
+    "launch_year": 1970,
+    "end_year": 1980,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "5.2 V8 318",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 5212,
+        "units_produced": "N/D"
+    },
+    "stats": {
+        "power": 215,
+        "top_speed": 180,
+        "zero_to_100": 9.5,
+        "fuel_economy": 5,
+        "trunk": 436,
+        "production_years": 11,
+        "weight_kg": 1525,
+        "price_brl_2026": 149500,
+        "score": 80
+    },
+    "trivia": "Versão esportiva do Dart nacional, o Charger R/T tinha V8 de taxa de compressão mais alta e 215 cv, e foi apontado pela Quatro Rodas como o carro brasileiro mais veloz de sua estreia."
+}

@@ -1,31 +1,31 @@
 {
-    "number": "25/52",
-    "name": "CORCEL II",
-    "brand": "FORD",
-    "version": "1.4",
-    "body_type": "CUPÊ",
-    "points": null,
-    "year": 1978,
-    "launch_year": 1977,
-    "end_year": 1986,
-    "decade": "ANOS 70",
+    "number": "25/65",
+    "name": "VECTRA",
+    "brand": "CHEVROLET",
+    "version": "GSi 2.0 16V",
+    "body_type": "SEDÃ",
+    "points": 5,
+    "year": 1994,
+    "launch_year": 1993,
+    "end_year": 2011,
+    "decade": "ANOS 90",
     "specs": {
-        "engine": "1.4 4CIL",
+        "engine": "2.0 16V",
         "fuel": "GASOLINA",
         "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1372,
-        "units_produced": 750000
+        "displacement_cm3": 1998,
+        "units_produced": 540000
     },
     "stats": {
-        "power": 72,
-        "top_speed": 150,
-        "zero_to_100": 17.2,
-        "fuel_economy": 8.5,
-        "trunk": 380,
-        "production_years": 10,
-        "weight_kg": 964,
-        "price_brl_2026": 53100,
-        "score": 53
+        "power": 150,
+        "top_speed": 207.7,
+        "zero_to_100": 9.22,
+        "fuel_economy": 10.67,
+        "trunk": 388,
+        "production_years": 19,
+        "weight_kg": 1235,
+        "price_brl_2026": 277700,
+        "score": 90
     },
-    "trivia": "O Corcel II trouxe um design mais moderno, maior conforto e melhor acabamento, se tornando um dos carros mais vendidos do Brasil e um verdadeiro símbolo de uma nova era nas ruas do país."
+    "trivia": "Na estreia, o Vectra GSi foi o carro nacional mais rápido e veloz já testado pela Quatro Rodas: 9,22 segundos no 0-100 e 207,7 km/h de máxima."
 }

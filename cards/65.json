@@ -1,0 +1,31 @@
+{
+    "number": "65/65",
+    "name": "WILLYS GORDINI",
+    "brand": "WILLYS",
+    "version": "845",
+    "body_type": "SEDÃ",
+    "points": 1,
+    "year": 1962,
+    "launch_year": 1962,
+    "end_year": 1968,
+    "decade": "ANOS 60",
+    "specs": {
+        "engine": "0.8 4CIL",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 845,
+        "units_produced": 41052
+    },
+    "stats": {
+        "power": 40,
+        "top_speed": 125,
+        "zero_to_100": 28.7,
+        "fuel_economy": 8.3,
+        "trunk": 200,
+        "production_years": 7,
+        "weight_kg": 750,
+        "price_brl_2026": 70300,
+        "score": 21
+    },
+    "trivia": "Versão mais potente do Dauphine, o Gordini levava o nome do preparador Amédée Gordini e tinha câmbio de quatro marchas. A propaganda prometia \"40 hp de emoção\"."
+}

@@ -1,10 +1,10 @@
 {
-    "number": "02/52",
+    "number": "02/65",
     "name": "KOMBI",
     "brand": "VOLKSWAGEN",
     "version": "STANDARD 1.5",
     "body_type": "VAN",
-    "points": null,
+    "points": 1,
     "year": 1975,
     "launch_year": 1957,
     "end_year": 2013,
@@ -25,7 +25,7 @@
         "production_years": 57,
         "weight_kg": 1130,
         "price_brl_2026": 113500,
-        "score": 66
+        "score": 59
     },
     "trivia": "A Kombi se tornou um símbolo de liberdade no Brasil, sendo usada por famílias, trabalhadores e aventureiros em todo o país."
 }

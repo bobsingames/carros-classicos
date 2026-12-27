@@ -1,10 +1,10 @@
 {
-    "number": "06/52",
+    "number": "06/65",
     "name": "VARIANT",
     "brand": "VOLKSWAGEN",
     "version": "1600",
     "body_type": "PERUA",
-    "points": null,
+    "points": 1,
     "year": 1969,
     "launch_year": 1969,
     "end_year": 1977,
@@ -25,7 +25,7 @@
         "production_years": 9,
         "weight_kg": 945,
         "price_brl_2026": 78400,
-        "score": 34
+        "score": 33
     },
     "trivia": "A Variant foi um dos primeiros carros familiares da Volkswagen no Brasil e se destacou pelo espaço interno, conforto e confiabilidade."
 }

@@ -1,31 +1,31 @@
 {
-    "number": "46/52",
-    "name": "DODGE POLARA",
-    "brand": "DODGE",
-    "version": "GL 1.8",
-    "body_type": "CUPÊ",
-    "points": null,
-    "year": 1976,
-    "launch_year": 1973,
-    "end_year": 1981,
-    "decade": "ANOS 70",
+    "number": "46/65",
+    "name": "ELBA",
+    "brand": "FIAT",
+    "version": "CS 1.5",
+    "body_type": "PERUA",
+    "points": 3,
+    "year": 1986,
+    "launch_year": 1986,
+    "end_year": 1996,
+    "decade": "ANOS 80",
     "specs": {
-        "engine": "1.8 4CIL",
-        "fuel": "GASOLINA",
-        "drivetrain": "TRASEIRA",
-        "displacement_cm3": 1799,
-        "units_produced": 92665
+        "engine": "1.5 SEVEL",
+        "fuel": "ÁLCOOL",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1498,
+        "units_produced": 150286
     },
     "stats": {
-        "power": 93,
-        "top_speed": 158,
-        "zero_to_100": 14.05,
-        "fuel_economy": 9,
-        "trunk": 316,
-        "production_years": 9,
-        "weight_kg": 972,
-        "price_brl_2026": 78300,
-        "score": 60
+        "power": 71.4,
+        "top_speed": 160,
+        "zero_to_100": 14.8,
+        "fuel_economy": 8,
+        "trunk": 610,
+        "production_years": 11,
+        "weight_kg": 912,
+        "price_brl_2026": 80600,
+        "score": 63
     },
-    "trivia": "Nascido como Dodge 1800 em 1973, ganhou o nome Polara e um motor recalibrado em 1976. Ficou 6 segundos mais rápido no 0-100 e deixou para trás a fama de problemático."
+    "trivia": "Derivada do Uno, a Elba foi lançada em 1986 e se destacou pelo espaço para bagagem em uma carroceria compacta."
 }

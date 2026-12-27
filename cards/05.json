@@ -1,10 +1,10 @@
 {
-    "number": "05/52",
+    "number": "05/65",
     "name": "SP2",
     "brand": "VOLKSWAGEN",
     "version": "1700",
     "body_type": "CUPÊ",
-    "points": null,
+    "points": 3,
     "year": 1972,
     "launch_year": 1972,
     "end_year": 1976,
@@ -25,7 +25,7 @@
         "production_years": 5,
         "weight_kg": 890,
         "price_brl_2026": 105500,
-        "score": 40
+        "score": 39
     },
     "trivia": "Projetado no Brasil, o SP2 foi o esportivo da Volkswagen com motor 1700 e se tornou um ícone de design e exclusividade, com pouco mais de 10 mil unidades."
 }

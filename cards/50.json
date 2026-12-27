@@ -1,31 +1,31 @@
 {
-    "number": "50/52",
-    "name": "CORSA",
-    "brand": "CHEVROLET",
-    "version": "GSi 1.6 16V",
-    "body_type": "HATCH",
-    "points": null,
-    "year": 1995,
-    "launch_year": 1994,
-    "end_year": 2016,
-    "decade": "ANOS 90",
+    "number": "50/65",
+    "name": "ALFA ROMEO 2300",
+    "brand": "ALFA ROMEO",
+    "version": "B 2.3",
+    "body_type": "SEDÃ",
+    "points": 3,
+    "year": 1977,
+    "launch_year": 1974,
+    "end_year": 1986,
+    "decade": "ANOS 70",
     "specs": {
-        "engine": "1.6 16V",
+        "engine": "2.3 4CIL",
         "fuel": "GASOLINA",
-        "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1598,
-        "units_produced": 2900000
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 2310,
+        "units_produced": 30000
     },
     "stats": {
-        "power": 108,
-        "top_speed": 195.2,
-        "zero_to_100": 11.04,
-        "fuel_economy": 12.7,
-        "trunk": 260,
-        "production_years": 23,
-        "weight_kg": 945,
-        "price_brl_2026": 168300,
-        "score": 96
+        "power": 141,
+        "top_speed": 164,
+        "zero_to_100": 14.2,
+        "fuel_economy": 5.1,
+        "trunk": 436,
+        "production_years": 13,
+        "weight_kg": 1385,
+        "price_brl_2026": 138800,
+        "score": 50
     },
-    "trivia": "O Corsa trouxe linhas arredondadas e injeção eletrônica aos carros de entrada. O GSi, com motor 1.6 16V importado da Hungria e ABS de série, teve só cerca de 2,5 mil unidades."
+    "trivia": "Único Alfa Romeo fabricado em série no Brasil, o 2300 tinha duplo comando de válvulas, câmbio de cinco marchas e luxo de sobra para disputar clientes com Landau e Diplomata."
 }

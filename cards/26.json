@@ -1,31 +1,31 @@
 {
-    "number": "26/52",
-    "name": "DEL REY",
-    "brand": "FORD",
-    "version": "OURO 1.6",
-    "body_type": "SEDÃ",
-    "points": null,
-    "year": 1983,
-    "launch_year": 1981,
-    "end_year": 1991,
-    "decade": "ANOS 80",
+    "number": "26/65",
+    "name": "ASTRA",
+    "brand": "CHEVROLET",
+    "version": "GSi 2.0 16V",
+    "body_type": "HATCH",
+    "points": 5,
+    "year": 2003,
+    "launch_year": 1998,
+    "end_year": 2011,
+    "decade": "ANOS 00",
     "specs": {
-        "engine": "1.6 CHT",
-        "fuel": "ÁLCOOL",
+        "engine": "2.0 16V",
+        "fuel": "GASOLINA",
         "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1555,
-        "units_produced": 350000
+        "displacement_cm3": 1998,
+        "units_produced": 615000
     },
     "stats": {
-        "power": 69,
-        "top_speed": 139,
-        "zero_to_100": 21.6,
-        "fuel_economy": 6.5,
-        "trunk": 343,
-        "production_years": 11,
-        "weight_kg": 1074,
-        "price_brl_2026": 174400,
-        "score": 49
+        "power": 136,
+        "top_speed": 201,
+        "zero_to_100": 10.9,
+        "fuel_economy": 6.9,
+        "trunk": 370,
+        "production_years": 14,
+        "weight_kg": 1180,
+        "price_brl_2026": 149200,
+        "score": 79
     },
-    "trivia": "O Del Rey foi um marco da era moderna da Ford no Brasil, trazendo mais conforto, espaço e tecnologia, e se tornando um dos sedãs mais desejados e respeitados da década de 80."
+    "trivia": "Produzido em São Caetano do Sul a partir de 1998, o Astra foi o sucessor do Kadett. O GSi trazia motor 2.0 16V de 136 cv, rodas de 16 polegadas e freios a disco nas quatro rodas."
 }

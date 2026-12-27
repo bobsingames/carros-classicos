@@ -1,31 +1,31 @@
 {
-    "number": "39/52",
-    "name": "PUMA GTE",
-    "brand": "PUMA",
-    "version": "1600",
-    "body_type": "CUPÊ",
-    "points": null,
-    "year": 1976,
-    "launch_year": 1970,
-    "end_year": 1980,
+    "number": "39/65",
+    "name": "F-100",
+    "brand": "FORD",
+    "version": "4.5 V8",
+    "body_type": "PICAPE",
+    "points": 3,
+    "year": 1975,
+    "launch_year": 1957,
+    "end_year": 1985,
     "decade": "ANOS 70",
     "specs": {
-        "engine": "1.6 BOXER",
+        "engine": "4.5 V8",
         "fuel": "GASOLINA",
         "drivetrain": "TRASEIRA",
-        "displacement_cm3": 1584,
-        "units_produced": 8705
+        "displacement_cm3": 4458,
+        "units_produced": "N/D"
     },
     "stats": {
-        "power": 70,
-        "top_speed": 158,
-        "zero_to_100": 16.7,
-        "fuel_economy": 11,
-        "trunk": 50,
-        "production_years": 11,
-        "weight_kg": 785,
-        "price_brl_2026": 136400,
-        "score": 58
+        "power": 168,
+        "top_speed": 150,
+        "zero_to_100": 19,
+        "fuel_economy": 3,
+        "trunk": 1655,
+        "production_years": 29,
+        "weight_kg": 1750,
+        "price_brl_2026": 103900,
+        "score": 73
     },
-    "trivia": "O Puma GTE usava carroceria de fibra de vidro e motor Volkswagen boxer refrigerado a ar."
+    "trivia": "Fabricada no Brasil a partir de outubro de 1957, a F-100 abriu a linhagem de picapes Ford no país. O V8 de 4,5 litros dos anos 70 era o mesmo dos grandes sedãs da marca."
 }

@@ -1,31 +1,31 @@
 {
-    "number": "49/52",
-    "name": "MAVERICK GT",
-    "brand": "FORD",
-    "version": "GT 5.0 V8",
-    "body_type": "CUPÊ",
-    "points": null,
-    "year": 1974,
-    "launch_year": 1973,
-    "end_year": 1979,
-    "decade": "ANOS 70",
+    "number": "49/65",
+    "name": "STRADA",
+    "brand": "FIAT",
+    "version": "LX 1.6 16V",
+    "body_type": "PICAPE",
+    "points": 5,
+    "year": 1998,
+    "launch_year": 1998,
+    "end_year": null,
+    "decade": "ANOS 90",
     "specs": {
-        "engine": "5.0 V8 302",
+        "engine": "1.6 16V",
         "fuel": "GASOLINA",
-        "drivetrain": "TRASEIRA",
-        "displacement_cm3": 4942,
-        "units_produced": 10573
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1580,
+        "units_produced": "N/D"
     },
     "stats": {
-        "power": 197,
-        "top_speed": 178,
-        "zero_to_100": 11.6,
-        "fuel_economy": 4.5,
-        "trunk": 417,
-        "production_years": 7,
-        "weight_kg": 1394,
-        "price_brl_2026": 120800,
-        "score": 69
+        "power": 106,
+        "top_speed": 180,
+        "zero_to_100": 9.9,
+        "fuel_economy": 10.7,
+        "trunk": 1100,
+        "production_years": 29,
+        "weight_kg": 1065,
+        "price_brl_2026": 93000,
+        "score": 100
     },
-    "trivia": "O Maverick GT estreou no Brasil em 1973 com o V8 Windsor de 302 polegadas cúbicas."
+    "trivia": "Picape da família Palio, a Strada chegou no fim de 1998 e foi pioneira na cabine estendida entre as picapes leves. Segue em produção até hoje."
 }

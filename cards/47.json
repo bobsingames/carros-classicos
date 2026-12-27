@@ -1,31 +1,31 @@
 {
-    "number": "47/52",
-    "name": "ALFA ROMEO 2300",
-    "brand": "ALFA ROMEO",
-    "version": "B 2.3",
+    "number": "47/65",
+    "name": "OGGI",
+    "brand": "FIAT",
+    "version": "CS 1.3",
     "body_type": "SEDÃ",
-    "points": null,
-    "year": 1977,
-    "launch_year": 1974,
-    "end_year": 1986,
-    "decade": "ANOS 70",
+    "points": 1,
+    "year": 1984,
+    "launch_year": 1983,
+    "end_year": 1985,
+    "decade": "ANOS 80",
     "specs": {
-        "engine": "2.3 4CIL",
-        "fuel": "GASOLINA",
-        "drivetrain": "TRASEIRA",
-        "displacement_cm3": 2310,
-        "units_produced": 30000
+        "engine": "1.3",
+        "fuel": "ÁLCOOL",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1297,
+        "units_produced": 20419
     },
     "stats": {
-        "power": 141,
-        "top_speed": 164,
-        "zero_to_100": 14.2,
-        "fuel_economy": 5.1,
-        "trunk": 436,
-        "production_years": 13,
-        "weight_kg": 1385,
-        "price_brl_2026": 138800,
-        "score": 59
+        "power": 58,
+        "top_speed": 149.3,
+        "zero_to_100": 15.83,
+        "fuel_economy": 8.46,
+        "trunk": 440,
+        "production_years": 3,
+        "weight_kg": 840,
+        "price_brl_2026": 79500,
+        "score": 38
     },
-    "trivia": "Único Alfa Romeo fabricado em série no Brasil, o 2300 tinha duplo comando de válvulas, câmbio de cinco marchas e luxo de sobra para disputar clientes com Landau e Diplomata."
+    "trivia": "Sedã derivado do Fiat 147, o Oggi estreou no Brasil o cut-off, que cortava o combustível nas descidas. Seu trunfo era o porta-malas de 440 litros."
 }

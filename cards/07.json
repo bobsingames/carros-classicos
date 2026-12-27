@@ -1,10 +1,10 @@
 {
-    "number": "07/52",
+    "number": "07/65",
     "name": "PASSAT",
     "brand": "VOLKSWAGEN",
     "version": "L 1.5",
     "body_type": "SEDÃ",
-    "points": null,
+    "points": 3,
     "year": 1974,
     "launch_year": 1974,
     "end_year": 1988,
@@ -25,7 +25,7 @@
         "production_years": 15,
         "weight_kg": 910,
         "price_brl_2026": 58300,
-        "score": 65
+        "score": 60
     },
     "trivia": "O Passat inaugurou na Volkswagen brasileira a combinação de motor dianteiro refrigerado a água e tração dianteira."
 }

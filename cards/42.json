@@ -1,31 +1,31 @@
 {
-    "number": "42/52",
-    "name": "TOYOTA BANDEIRANTE",
-    "brand": "TOYOTA",
-    "version": "JIPE 3.8",
-    "body_type": "JIPE",
-    "points": null,
-    "year": 1978,
-    "launch_year": 1962,
-    "end_year": 2001,
-    "decade": "ANOS 70",
+    "number": "42/65",
+    "name": "UNO TURBO",
+    "brand": "FIAT",
+    "version": "1.4 TURBO",
+    "body_type": "HATCH",
+    "points": 5,
+    "year": 1994,
+    "launch_year": 1984,
+    "end_year": 2021,
+    "decade": "ANOS 90",
     "specs": {
-        "engine": "3.8 DIESEL 4CIL",
-        "fuel": "DIESEL",
-        "drivetrain": "INTEGRAL",
-        "displacement_cm3": 3784,
-        "units_produced": 103750
+        "engine": "1.4 TURBO",
+        "fuel": "GASOLINA",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1372,
+        "units_produced": 1801
     },
     "stats": {
-        "power": 95.3,
-        "top_speed": 106.6,
-        "zero_to_100": 29.7,
-        "fuel_economy": 7,
-        "trunk": 100,
-        "production_years": 40,
-        "weight_kg": 1580,
-        "price_brl_2026": 104000,
-        "score": 62
+        "power": 118,
+        "top_speed": 192.6,
+        "zero_to_100": 8.96,
+        "fuel_economy": 8.8,
+        "trunk": 290,
+        "production_years": 38,
+        "weight_kg": 975,
+        "price_brl_2026": 192500,
+        "score": 87
     },
-    "trivia": "Primeiro Toyota produzido em série fora do Japão, o Bandeirante usava motor diesel Mercedes-Benz e tração 4x4, e virou sinônimo de resistência no interior do Brasil."
+    "trivia": "O Uno Turbo foi o primeiro carro nacional com motor turbo de fábrica, trazendo desempenho, tecnologia e um visual exclusivo, e se tornou um ícone entre os entusiastas na década de 90."
 }

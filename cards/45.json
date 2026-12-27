@@ -1,31 +1,31 @@
 {
-    "number": "45/52",
-    "name": "DODGE CHARGER R/T",
-    "brand": "DODGE",
-    "version": "R/T 5.2 V8",
-    "body_type": "CUPÊ",
-    "points": null,
-    "year": 1971,
-    "launch_year": 1970,
-    "end_year": 1980,
-    "decade": "ANOS 70",
+    "number": "45/65",
+    "name": "PRÊMIO",
+    "brand": "FIAT",
+    "version": "CS 1.5",
+    "body_type": "SEDÃ",
+    "points": 1,
+    "year": 1985,
+    "launch_year": 1985,
+    "end_year": 1994,
+    "decade": "ANOS 80",
     "specs": {
-        "engine": "5.2 V8 318",
-        "fuel": "GASOLINA",
-        "drivetrain": "TRASEIRA",
-        "displacement_cm3": 5212,
-        "units_produced": "N/D"
+        "engine": "1.5 SEVEL",
+        "fuel": "ÁLCOOL",
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1498,
+        "units_produced": 180000
     },
     "stats": {
-        "power": 215,
-        "top_speed": 180,
-        "zero_to_100": 9.5,
-        "fuel_economy": 5,
-        "trunk": 436,
-        "production_years": 11,
-        "weight_kg": 1525,
-        "price_brl_2026": 149500,
-        "score": 88
+        "power": 71.4,
+        "top_speed": 157,
+        "zero_to_100": 15.77,
+        "fuel_economy": 8.3,
+        "trunk": 530,
+        "production_years": 10,
+        "weight_kg": 934,
+        "price_brl_2026": 80600,
+        "score": 54
     },
-    "trivia": "Versão esportiva do Dart nacional, o Charger R/T tinha V8 de taxa de compressão mais alta e 215 cv, e foi apontado pela Quatro Rodas como o carro brasileiro mais veloz de sua estreia."
+    "trivia": "O Fiat Prêmio foi a versão sedã do Uno e se destacou pelo espaço interno, economia e confiabilidade, se tornando um dos carros mais queridos e presentes nas famílias brasileiras nos anos 80 e 90."
 }

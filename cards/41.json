@@ -1,31 +1,31 @@
 {
-    "number": "41/52",
-    "name": "SANTA MATILDE",
-    "brand": "SANTA MATILDE",
-    "version": "SM 4.1",
-    "body_type": "CUPÊ",
-    "points": null,
-    "year": 1981,
-    "launch_year": 1978,
-    "end_year": 1988,
+    "number": "41/65",
+    "name": "UNO",
+    "brand": "FIAT",
+    "version": "S 1.050",
+    "body_type": "HATCH",
+    "points": 1,
+    "year": 1984,
+    "launch_year": 1984,
+    "end_year": 2021,
     "decade": "ANOS 80",
     "specs": {
-        "engine": "4.1 250-S",
+        "engine": "1.0 4CIL",
         "fuel": "GASOLINA",
-        "drivetrain": "TRASEIRA",
-        "displacement_cm3": 4093,
-        "units_produced": 937
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1049,
+        "units_produced": 4379356
     },
     "stats": {
-        "power": 171,
-        "top_speed": 170,
-        "zero_to_100": 13.1,
-        "fuel_economy": 6,
-        "trunk": 250,
-        "production_years": 11,
-        "weight_kg": 1240,
-        "price_brl_2026": 233500,
-        "score": 64
+        "power": 52,
+        "top_speed": 139.3,
+        "zero_to_100": 18.24,
+        "fuel_economy": 12.3,
+        "trunk": 290,
+        "production_years": 38,
+        "weight_kg": 820,
+        "price_brl_2026": 73800,
+        "score": 69
     },
-    "trivia": "Fabricado pela Companhia Industrial Santa Matilde em Três Rios, o SM 4.1 combinava uma carroceria de fibra de vidro com o seis-cilindros do Chevrolet Opala."
+    "trivia": "O Fiat Uno foi um marco no Brasil por unir economia, robustez e praticidade, se tornando um dos carros mais vendidos da história e presença garantida nas ruas de todo o país."
 }

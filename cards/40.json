@@ -1,31 +1,31 @@
 {
-    "number": "40/52",
-    "name": "MIURA",
-    "brand": "MIURA",
-    "version": "SPORT 1.6",
-    "body_type": "CUPÊ",
-    "points": null,
-    "year": 1977,
-    "launch_year": 1977,
-    "end_year": 1992,
+    "number": "40/65",
+    "name": "FIAT 147",
+    "brand": "FIAT",
+    "version": "L 1050",
+    "body_type": "HATCH",
+    "points": 1,
+    "year": 1976,
+    "launch_year": 1976,
+    "end_year": 1986,
     "decade": "ANOS 70",
     "specs": {
-        "engine": "1.6 BOXER",
+        "engine": "1.05 4CIL",
         "fuel": "GASOLINA",
-        "drivetrain": "TRASEIRA",
-        "displacement_cm3": 1584,
-        "units_produced": 3500
+        "drivetrain": "DIANTEIRA",
+        "displacement_cm3": 1048,
+        "units_produced": 709230
     },
     "stats": {
-        "power": 65,
-        "top_speed": 135.5,
-        "zero_to_100": 25,
-        "fuel_economy": 8.9,
-        "trunk": "N/D",
-        "production_years": 16,
-        "weight_kg": 840,
-        "price_brl_2026": 123300,
-        "score": 48
+        "power": 55,
+        "top_speed": 136,
+        "zero_to_100": 19.4,
+        "fuel_economy": 12.3,
+        "trunk": 350,
+        "production_years": 11,
+        "weight_kg": 780,
+        "price_brl_2026": 46500,
+        "score": 41
     },
-    "trivia": "O Miura Sport foi lançado em 1977 no Rio Grande do Sul e usava mecânica traseira da Volkswagen Brasília."
+    "trivia": "O Fiat 147 foi o primeiro carro da Fiat produzido no Brasil e, em 1979, o primeiro a álcool feito em série no país. Era conhecido pelo baixo consumo e pela manutenção simples."
 }

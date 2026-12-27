@@ -1,10 +1,10 @@
 {
-    "number": "21/52",
+    "number": "21/65",
     "name": "VERANEIO",
     "brand": "CHEVROLET",
     "version": "CUSTOM 4.1",
     "body_type": "PERUA",
-    "points": null,
+    "points": 1,
     "year": 1989,
     "launch_year": 1964,
     "end_year": 1994,
@@ -25,7 +25,7 @@
         "production_years": 31,
         "weight_kg": 2184,
         "price_brl_2026": 156000,
-        "score": 83
+        "score": 81
     },
     "trivia": "A Veraneio foi um verdadeiro ícone no Brasil, conhecida pelo espaço, robustez e versatilidade, sendo a escolha de famílias, fazendeiros, empresas e aventureiros por várias gerações."
 }

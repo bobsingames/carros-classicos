@@ -1,31 +1,31 @@
 {
-    "number": "35/52",
-    "name": "PRÊMIO",
-    "brand": "FIAT",
-    "version": "CS 1.5",
-    "body_type": "SEDÃ",
-    "points": null,
+    "number": "35/65",
+    "name": "F-1000",
+    "brand": "FORD",
+    "version": "SUPER SÉRIE 3.9",
+    "body_type": "PICAPE",
+    "points": 5,
     "year": 1985,
-    "launch_year": 1985,
-    "end_year": 1994,
+    "launch_year": 1979,
+    "end_year": 1998,
     "decade": "ANOS 80",
     "specs": {
-        "engine": "1.5 SEVEL",
-        "fuel": "ÁLCOOL",
-        "drivetrain": "DIANTEIRA",
-        "displacement_cm3": 1498,
-        "units_produced": 180000
+        "engine": "3.9 DIESEL 4CIL",
+        "fuel": "DIESEL",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 3922,
+        "units_produced": "N/D"
     },
     "stats": {
-        "power": 71.4,
-        "top_speed": 157,
-        "zero_to_100": 15.77,
-        "fuel_economy": 8.3,
-        "trunk": 530,
-        "production_years": 10,
-        "weight_kg": 934,
-        "price_brl_2026": 80600,
-        "score": 61
+        "power": 86.4,
+        "top_speed": 119.6,
+        "zero_to_100": 32.19,
+        "fuel_economy": 12.9,
+        "trunk": 1100,
+        "production_years": 20,
+        "weight_kg": 2010,
+        "price_brl_2026": 199100,
+        "score": 76
     },
-    "trivia": "O Fiat Prêmio foi a versão sedã do Uno e se destacou pelo espaço interno, economia e confiabilidade, se tornando um dos carros mais queridos e presentes nas famílias brasileiras nos anos 80 e 90."
+    "trivia": "A F-1000 se tornou sinônimo de força e confiabilidade no campo e na cidade, sendo uma das picapes mais queridas e respeitadas da história do Brasil, ainda presente nas estradas até hoje."
 }

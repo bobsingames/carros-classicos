@@ -20,7 +20,7 @@
         "power": 215,
         "top_speed": 180,
         "zero_to_100": 9.5,
-        "fuel_economy": 5,
+        "fuel_economy": 5.0,
         "trunk": 436,
         "production_years": 11,
         "weight_kg": 1525,

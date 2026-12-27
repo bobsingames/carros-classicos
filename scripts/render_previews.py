@@ -307,11 +307,9 @@ def load_stat_icons(template):
     return icons
 
 
-def draw_panel(canvas, card, attributes, icons):
+def draw_specs(canvas, card):
+    """Valores da faixa; os títulos e os ícones já vêm impressos no template."""
     draw = ImageDraw.Draw(canvas)
-    draw.rounded_rectangle((32, 1350, 992, 1492), 59, fill=NAVY)
-    # The top strip already contains the engine, calendar and car pictograms.
-    draw.rectangle((32, 945, 992, 1410), fill=NAVY)
     specs = card["specs"]
     for x, value, width in (
         (185, specs["engine"], 153),
@@ -328,6 +326,13 @@ def draw_panel(canvas, card, attributes, icons):
                     break
             for row, line in enumerate(lines):
                 draw.text((x, 913 + (row - (len(lines) - 1) / 2) * 24), line, INK, face, anchor="lm")
+
+
+def draw_panel(canvas, card, attributes, icons, draw_specs=draw_specs):
+    draw = ImageDraw.Draw(canvas)
+    draw.rounded_rectangle((32, 1350, 992, 1492), 59, fill=NAVY)
+    draw.rectangle((32, 945, 992, 1410), fill=NAVY)
+    draw_specs(canvas, card)
 
     draw.rounded_rectangle((57, 960, 502, 1020), 13, fill=RED, outline=RULE, width=2)
     draw.ellipse((76, 973, 108, 1005), outline=CREAM, width=2)
@@ -383,7 +388,7 @@ def main():
     args = parser.parse_args()
     attributes = read_json(ROOT / "attributes.json")
 
-    with Image.open(ROOT / "templates" / "initial.png") as template:
+    with Image.open(ROOT / "images" / "templates" / "initial.png") as template:
         icons = load_stat_icons(template)
         args.output_dir.mkdir(parents=True, exist_ok=True)
         for card_number in args.cards:

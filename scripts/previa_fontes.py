@@ -13,7 +13,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 import render_molduras as molduras
-from render_previews import NAVY, ROOT, draw_panel, font, load_stat_icons, read_json
+from render_previews import NAVY, ROOT, font, load_stat_icons, read_json
 
 def fontes(pasta):
     for arquivo in sorted(pasta.iterdir()):
@@ -33,8 +33,8 @@ def carta(numero, dados, template, icones, atributos):
     face = ImageFont.truetype(io.BytesIO(dados), molduras.CORPO) if dados else molduras.title_font()
     with Image.open(ROOT / "reference_images" / "fotos" / f"{numero:02d}.jpg") as foto:
         molduras.design_c(canvas, template, card, foto, face)
-    draw_panel(canvas, card, atributos, icones)
-    molduras.draw_title(canvas, template, molduras.GAME_NAME.upper())
+    molduras.card_panel(canvas, template, card, atributos, icones)
+    molduras.draw_title(canvas, template, molduras.GAME_NAME)
     textos = f"{card['name']}{card['year']}{card['version'] or ''}"
     return canvas.convert("RGB"), sorted({c for c in textos if not molduras.has_glyph(face, c)})
 
@@ -58,7 +58,7 @@ def main():
     parser.add_argument("--output-dir", type=Path, default=ROOT / "preview3" / "fontes")
     args = parser.parse_args()
     atributos = read_json(ROOT / "attributes.json")
-    with Image.open(ROOT / "templates" / "initial.png") as origem:
+    with Image.open(ROOT / "images" / "templates" / "initial.png") as origem:
         template = origem.convert("RGBA")
     icones = load_stat_icons(template)
     args.output_dir.mkdir(parents=True, exist_ok=True)

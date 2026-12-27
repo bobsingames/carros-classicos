@@ -10,8 +10,8 @@ from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 from render_previews import (
-    CREAM, NAVY, PAPER, RED, ROOT, RULE, STAT_ROWS, YEAR_FONT,
-    draw_box_text, draw_panel, font, load_stat_icons, read_json,
+    CREAM, INK, NAVY, PAPER, RED, ROOT, RULE, STAT_ROWS, YEAR_FONT,
+    draw_box_text, draw_panel, font, load_stat_icons, read_json, wrapped_lines,
 )
 
 GAME_NAME = "Lendas de Garagem"
@@ -26,6 +26,11 @@ YEAR = (54, 268, 268, 350)
 OCHRE = "#c98a2b"
 RUST = "#b9481f"
 TITULO = ROOT / "assets" / "fonts" / "super_retro_m54.zip", "Super Retro Italic M54.ttf"
+JOGO = ROOT / "assets" / "fonts" / "kelvinized.zip", "Kelvinized.ttf"
+DECADA = ROOT / "assets" / "fonts" / "hightop.zip", "Hightop-Demo-Regular.ttf"
+ROTULO = ROOT / "assets" / "fonts" / "racing_sans_one.zip", "RacingSansOne-Regular.ttf"
+VALOR = ROOT / "assets" / "fonts" / "barlow_condensed.zip", "BarlowCondensed-Regular.ttf"
+AFINA = (11, 3)                      # quanto tirar dos traços do nome do jogo: na horizontal e na vertical
 CORPO = 256                          # corpo em que os textos do cabeçalho são desenhados
 APERTO = 0.62                        # quanto a letra pode estreitar antes de perder altura
 LABEL_MAX = 330                      # largura máxima da etiqueta da versão C
@@ -115,11 +120,12 @@ def year_text(canvas, year, box, color):
 
 
 @lru_cache
-def title_font():
-    """Fonte do nome, do ano e da versão no desenho C, lida direto do pacote."""
-    pacote, arquivo = TITULO
+def title_font(source=TITULO, size=CORPO):
+    """Lê a fonte direto do pacote: TITULO (nome, ano e versão), JOGO (nome do jogo), DECADA (selo),
+    ROTULO e VALOR (faixa Motor / Lançamento / Tração)."""
+    pacote, arquivo = source
     with zipfile.ZipFile(pacote) as z:
-        return ImageFont.truetype(io.BytesIO(z.read(arquivo)), CORPO)
+        return ImageFont.truetype(io.BytesIO(z.read(arquivo)), size)
 
 
 def draw_line(face, text):
@@ -218,14 +224,62 @@ def star(cx, cy, size):
     return [(cx + x * size / 20, cy + y * size / 20) for x, y in points]
 
 
+def cap_font(source, height):
+    """Fonte no corpo em que as maiúsculas têm a altura pedida."""
+    _, top, _, bottom = title_font(source, 200).getbbox("H")
+    return title_font(source, round(200 * height / (bottom - top)))
+
+
+def spec_strip(canvas, card, template):
+    """Títulos e valores da faixa. Os títulos impressos no template são cobertos antes."""
+    draw = ImageDraw.Draw(canvas)
+    label = cap_font(ROTULO, 19)
+    while draw.textlength("LANÇAMENTO", label) > 170:
+        label = title_font(ROTULO, label.size - 1)
+    for x, title, value, width in (
+        (185, "MOTOR", card["specs"]["engine"], 158),
+        (474, "LANÇAMENTO", str(card["launch_year"]), 172),
+        (792, "TRAÇÃO", card["specs"]["drivetrain"], 158),
+    ):
+        # O papel liso logo abaixo do título, espelhado, cobre o texto impresso.
+        left, right = x - 6, x + width + 2
+        area = template.crop((left, 858, right, 942)).convert("RGBA")
+        cover = ImageOps.flip(template.crop((left, 901, right, 941))).convert("RGBA")
+        mask = Image.new("L", area.size)
+        ImageDraw.Draw(mask).rectangle((3, 3, area.width - 4, 41), fill=255)
+        area.paste(cover, (0, 3), mask.filter(ImageFilter.GaussianBlur(1.5)).crop((0, 3, area.width, 43)))
+        canvas.paste(area, (left, 858))
+        draw.text((x, 889), title, NAVY, label, anchor="ls")
+        for height, base in ((24, 926), (20, 924)):
+            face = cap_font(VALOR, height)
+            if draw.textlength(value, face) <= width:
+                draw.text((x, base), value, INK, face, anchor="ls")
+                break
+        else:
+            face = cap_font(VALOR, 17)
+            for row, line in enumerate(wrapped_lines(draw, value, face, width)):
+                draw.text((x, 914 + row * 21), line, INK, face, anchor="ls")
+
+
+def card_panel(canvas, template, card, attributes, icons):
+    """Painel de baixo da carta, com a faixa nas fontes da versão C."""
+    draw_panel(canvas, card, attributes, icons, lambda c, k: spec_strip(c, k, template))
+
+
+def badge_text(canvas, text, cy, width, height):
+    """Texto do selo da década, centrado na largura do selo."""
+    mask = fit_mask(line_mask(title_font(DECADA), text)[0], width, height)
+    canvas.paste(CREAM, (round(898 - mask.width / 2), round(cy - mask.height / 2)), mask)
+
+
 def common_marks(canvas, card):
     draw = ImageDraw.Draw(canvas)
     draw.line((258, 108, 766, 108), fill=NAVY, width=2)
-    draw.text((893, 57), "ANOS", CREAM, font(29), anchor="mm")
+    badge_text(canvas, "ANOS", 57, 88, 21)
     if card is BLANK_CARD:
         return
     draw.text((118, 76), f"#{card['number']}", CREAM, font(44), anchor="mm")
-    draw.text((893, 119), card["decade"].split()[-1], CREAM, font(75), anchor="mm")
+    badge_text(canvas, card["decade"].split()[-1], 119, 104, 58)
 
 
 def design_a(canvas, template, card, photo):
@@ -321,19 +375,27 @@ def design_c(canvas, template, card, photo, face=None):
 DESIGNS = {"A": design_a, "B": design_b, "C": design_c}
 
 
+def thin_mask(mask):
+    """Tira o negrito: a fonte só tem um peso, então os traços são afinados no desenho."""
+    wide, high = AFINA
+    mask = thin = ImageOps.expand(mask, 2 * wide)
+    for x in range(-wide, wide + 1):
+        y = round(high * (1 - (x / wide) ** 2) ** 0.5)
+        for dy in (-y, y):
+            thin = ImageChops.darker(thin, ImageChops.offset(mask, x, dy))
+    return thin.crop(thin.getbbox())
+
+
 def draw_title(canvas, template, title):
     """Troca o nome do jogo, que vem impresso no template."""
     canvas.paste(paper(canvas.size, title_tone(template)).crop((212, 34, 815, 104)), (212, 34))
-    size = 50
-    while font(size).getlength(title) > 480:
-        size -= 1
-    half = font(size).getlength(title) / 2
+    text = fit_mask(thin_mask(line_mask(title_font(JOGO), title)[0]), 480, 56)
+    canvas.paste(NAVY, (512 - text.width // 2, 68 - text.height // 2), text)
 
     def paint(draw, s):
-        for x in (512 - half - 34, 512 + half + 34):
+        for x in (512 - text.width / 2 - 30, 512 + text.width / 2 + 30):
             draw.polygon([s(*p) for p in star(x, 67, 14)], fill=RED)
     shapes(canvas, paint)
-    ImageDraw.Draw(canvas).text((512, 66 + size * 0.35), title, NAVY, font(size), anchor="ms")
 
 
 def main():
@@ -344,18 +406,18 @@ def main():
     parser.add_argument("--photos-dir", type=Path, default=ROOT / "reference_images" / "fotos")
     parser.add_argument("--output-dir", type=Path, default=ROOT / "images" / "cards")
     parser.add_argument("--titulo", default=GAME_NAME, help="Nome do jogo no topo da carta.")
-    parser.add_argument("--template", nargs="?", type=Path, const=ROOT / "templates" / "current.png",
+    parser.add_argument("--template", nargs="?", type=Path, const=ROOT / "images" / "templates" / "current.png",
                         help="Gera só o template em branco da versão C, com a janela da foto transparente.")
     args = parser.parse_args()
     attributes = read_json(ROOT / "attributes.json")
-    with Image.open(ROOT / "templates" / "initial.png") as source:
+    with Image.open(ROOT / "images" / "templates" / "initial.png") as source:
         template = source.convert("RGBA")
     icons = load_stat_icons(template)
     if args.template:
         canvas = template.copy()
         design_c(canvas, template, BLANK_CARD, None)
-        draw_panel(canvas, BLANK_CARD, attributes, icons)
-        draw_title(canvas, template, args.titulo.upper())
+        card_panel(canvas, template, BLANK_CARD, attributes, icons)
+        draw_title(canvas, template, args.titulo)
         canvas.save(args.template)
         print(args.template)
         return
@@ -367,8 +429,8 @@ def main():
             for key in args.design:
                 canvas = template.copy()
                 DESIGNS[key](canvas, template, card, photo)
-                draw_panel(canvas, card, attributes, icons)
-                draw_title(canvas, template, args.titulo.upper())
+                card_panel(canvas, template, card, attributes, icons)
+                draw_title(canvas, template, args.titulo)
                 output = args.output_dir / (f"{number:02d}.png" if len(args.design) == 1 else f"{number:02d}-{key}.png")
                 canvas.convert("RGB").save(output)
                 print(output)

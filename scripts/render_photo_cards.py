@@ -72,7 +72,7 @@ def main():
 
     attributes = read_json(ROOT / "attributes.json")
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    with Image.open(ROOT / "templates" / "initial.png") as template:
+    with Image.open(ROOT / "images" / "templates" / "initial.png") as template:
         icons = load_stat_icons(template)
         for card_path, photo_path, output in jobs:
             canvas = template.convert("RGBA")

@@ -30,6 +30,7 @@ JOGO = ROOT / "assets" / "fonts" / "kelvinized.zip", "Kelvinized.ttf"
 DECADA = ROOT / "assets" / "fonts" / "hightop.zip", "Hightop-Demo-Regular.ttf"
 ROTULO = ROOT / "assets" / "fonts" / "racing_sans_one.zip", "RacingSansOne-Regular.ttf"
 VALOR = ROOT / "assets" / "fonts" / "barlow_condensed.zip", "BarlowCondensed-Regular.ttf"
+DADO = ROOT / "assets" / "fonts" / "barlow_condensed.zip", "BarlowCondensed-Bold.ttf"
 AFINA = (11, 3)                      # quanto tirar dos traços do nome do jogo: na horizontal e na vertical
 CORPO = 256                          # corpo em que os textos do cabeçalho são desenhados
 APERTO = 0.62                        # quanto a letra pode estreitar antes de perder altura
@@ -122,7 +123,7 @@ def year_text(canvas, year, box, color):
 @lru_cache
 def title_font(source=TITULO, size=CORPO):
     """Lê a fonte direto do pacote: TITULO (nome, ano e versão), JOGO (nome do jogo), DECADA (selo),
-    ROTULO e VALOR (faixa Motor / Lançamento / Tração)."""
+    ROTULO (títulos da faixa e da tabela), VALOR (faixa) ou DADO (tabela)."""
     pacote, arquivo = source
     with zipfile.ZipFile(pacote) as z:
         return ImageFont.truetype(io.BytesIO(z.read(arquivo)), size)
@@ -224,9 +225,10 @@ def star(cx, cy, size):
     return [(cx + x * size / 20, cy + y * size / 20) for x, y in points]
 
 
-def cap_font(source, height):
-    """Fonte no corpo em que as maiúsculas têm a altura pedida."""
-    _, top, _, bottom = title_font(source, 200).getbbox("H")
+@lru_cache
+def cap_font(source, height, sample="H"):
+    """Fonte no corpo em que a letra de amostra tem a altura pedida."""
+    _, top, _, bottom = title_font(source, 200).getbbox(sample)
     return title_font(source, round(200 * height / (bottom - top)))
 
 
@@ -261,9 +263,20 @@ def spec_strip(canvas, card, template):
                 draw.text((x, 914 + row * 21), line, INK, face, anchor="ls")
 
 
+def stat_row(draw, y, label, value, unit):
+    """Linha da tabela: a unidade usa a fonte do número e só muda de cor."""
+    draw.text((175, y + 10), label, CREAM, cap_font(ROTULO, 20), anchor="ls")
+    face = cap_font(DADO, 26, "0")
+    gap = 9 if unit else 0
+    width = draw.textlength(value, face)
+    x = 756 - (width + gap + draw.textlength(unit, face)) / 2
+    draw.text((x, y + 13), value, RED, face, anchor="ls")
+    draw.text((x + width + gap, y + 13), unit, INK, face, anchor="ls")
+
+
 def card_panel(canvas, template, card, attributes, icons):
-    """Painel de baixo da carta, com a faixa nas fontes da versão C."""
-    draw_panel(canvas, card, attributes, icons, lambda c, k: spec_strip(c, k, template))
+    """Painel de baixo da carta, com a faixa e a tabela nas fontes da versão C."""
+    draw_panel(canvas, card, attributes, icons, lambda c, k: spec_strip(c, k, template), stat_row)
 
 
 def badge_text(canvas, text, cy, width, height):
@@ -403,7 +416,7 @@ def main():
     parser.add_argument("cards", nargs="*", type=int, help="Números das cartas. Omitir para gerar todas.")
     parser.add_argument("--design", nargs="+", choices=DESIGNS, default=["C"],
                         help="Com um só desenho, os arquivos saem como NN.png.")
-    parser.add_argument("--photos-dir", type=Path, default=ROOT / "reference_images" / "fotos")
+    parser.add_argument("--photos-dir", type=Path, default=ROOT / "photos")
     parser.add_argument("--output-dir", type=Path, default=ROOT / "images" / "cards")
     parser.add_argument("--titulo", default=GAME_NAME, help="Nome do jogo no topo da carta.")
     parser.add_argument("--template", nargs="?", type=Path, const=ROOT / "images" / "templates" / "current.png",

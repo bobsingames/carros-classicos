@@ -328,7 +328,19 @@ def draw_specs(canvas, card):
                 draw.text((x, 913 + (row - (len(lines) - 1) / 2) * 24), line, INK, face, anchor="lm")
 
 
-def draw_panel(canvas, card, attributes, icons, draw_specs=draw_specs):
+def draw_stat(draw, y, label, value, unit):
+    """Textos de uma linha da tabela de atributos, centrados em y."""
+    draw.text((175, y), label, CREAM, font(31), anchor="lm")
+    value_width = draw.textlength(value, font(37))
+    unit_width = draw.textlength(unit, font(25))
+    unit_gap = 9 if unit else 0
+    x = 756 - (value_width + unit_gap + unit_width) / 2
+    draw.text((x, y), value, RED, font(37), anchor="lm")
+    if unit:
+        draw.text((x + value_width + unit_gap, y + 3), unit, INK, font(25), anchor="lm")
+
+
+def draw_panel(canvas, card, attributes, icons, draw_specs=draw_specs, draw_stat=draw_stat):
     draw = ImageDraw.Draw(canvas)
     draw.rounded_rectangle((32, 1350, 992, 1492), 59, fill=NAVY)
     draw.rectangle((32, 945, 992, 1410), fill=NAVY)
@@ -359,16 +371,7 @@ def draw_panel(canvas, card, attributes, icons, draw_specs=draw_specs):
         glyph = icons[key]
         canvas.alpha_composite(glyph, (127 - glyph.width // 2, y - glyph.height // 2))
         attribute = attributes[key]
-        draw.text((175, y), attribute["label"].upper(), CREAM, font(31), anchor="lm")
-
-        value, unit = stat_text(card["stats"][key], attribute["unit"])
-        value_width = draw.textlength(value, font(37))
-        unit_width = draw.textlength(unit, font(25))
-        unit_gap = 9 if unit else 0
-        x = 756 - (value_width + unit_gap + unit_width) / 2
-        draw.text((x, y), value, RED, font(37), anchor="lm")
-        if unit:
-            draw.text((x + value_width + unit_gap, y + 3), unit, INK, font(25), anchor="lm")
+        draw_stat(draw, y, attribute["label"].upper(), *stat_text(card["stats"][key], attribute["unit"]))
 
     draw.rounded_rectangle((59, 1397, 213, 1436), 10, fill=RED)
     draw.text((136, 1416), "VOCÊ SABIA?", CREAM, font(25), anchor="mm")

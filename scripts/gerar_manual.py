@@ -205,7 +205,7 @@ def jpeg(im, largura=None, qualidade=90):
 @lru_cache
 def foto(numero):
     """Foto usada na carta, sem o cabeçalho e sem o painel."""
-    with Image.open(ROOT / "reference_images" / "fotos" / f"{numero}.jpg") as im:
+    with Image.open(ROOT / "photos" / f"{numero}.jpg") as im:
         return jpeg(im.convert("RGB"), 640)
 
 

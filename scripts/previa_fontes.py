@@ -31,7 +31,7 @@ def carta(numero, dados, template, icones, atributos):
     card = read_json(ROOT / "cards" / f"{numero:02d}.json")
     canvas = template.copy()
     face = ImageFont.truetype(io.BytesIO(dados), molduras.CORPO) if dados else molduras.title_font()
-    with Image.open(ROOT / "photos" / f"{numero:02d}.jpg") as foto:
+    with Image.open(ROOT / "images" / "photos" / f"{numero:02d}.jpg") as foto:
         molduras.design_c(canvas, template, card, foto, face)
     molduras.card_panel(canvas, template, card, atributos, icones)
     molduras.draw_title(canvas, template, molduras.GAME_NAME)

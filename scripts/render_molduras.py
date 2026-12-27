@@ -416,7 +416,7 @@ def main():
     parser.add_argument("cards", nargs="*", type=int, help="Números das cartas. Omitir para gerar todas.")
     parser.add_argument("--design", nargs="+", choices=DESIGNS, default=["C"],
                         help="Com um só desenho, os arquivos saem como NN.png.")
-    parser.add_argument("--photos-dir", type=Path, default=ROOT / "photos")
+    parser.add_argument("--photos-dir", type=Path, default=ROOT / "images" / "photos")
     parser.add_argument("--output-dir", type=Path, default=ROOT / "images" / "cards")
     parser.add_argument("--titulo", default=GAME_NAME, help="Nome do jogo no topo da carta.")
     parser.add_argument("--template", nargs="?", type=Path, const=ROOT / "images" / "templates" / "current.png",

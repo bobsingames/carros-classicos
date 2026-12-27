@@ -7,7 +7,7 @@ e a bandeira, código QR, BR e sete caracteres brancos. O número é fictício: 
 BRA, como nos modelos da resolução, e termina com o ano da carta.
 
 As fotos originais ficam em `reference_images/antes_da_placa/` e são sempre a
-entrada; o resultado vai para `photos/`. Só muda a área da placa.
+entrada; o resultado vai para `images/photos/`. Só muda a área da placa.
 
 Uso: python3 scripts/trocar_placas.py [números]
 """
@@ -20,7 +20,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
-FOTOS = ROOT / "photos"
+FOTOS = ROOT / "images" / "photos"
 ANTES = ROOT / "reference_images" / "antes_da_placa"
 PT = "/usr/share/fonts/truetype/paratype/"
 # GL-Nummernschild-Eng (Gutenberg Labo), livre: equivale à FE Engschrift das placas.

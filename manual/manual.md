@@ -63,6 +63,8 @@ Cada carta vale 1, 3 ou 5 pontos. O baralho tem esta divisão:
 
 As demais informações da carta são curiosidades. Não as use na comparação.
 
+> **Imagens:** as fotos são meramente ilustrativas e pertencem aos seus autores. Não temos nenhum direito sobre elas.
+
 ## Preparação da partida
 
 1. **Embaralhe** as 65 cartas.

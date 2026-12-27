@@ -1,0 +1,31 @@
+{
+    "number": "38/52",
+    "name": "PUMA GT",
+    "brand": "PUMA",
+    "version": "1600",
+    "body_type": "CUPÊ",
+    "points": 1,
+    "year": 1970,
+    "launch_year": 1967,
+    "end_year": 1970,
+    "decade": "ANOS 70",
+    "specs": {
+        "engine": "1.6 BOXER",
+        "fuel": "GASOLINA",
+        "drivetrain": "TRASEIRA",
+        "displacement_cm3": 1584,
+        "units_produced": 423
+    },
+    "stats": {
+        "power": 70,
+        "top_speed": 165.9,
+        "zero_to_100": 14.0,
+        "fuel_economy": 11,
+        "trunk": 50,
+        "production_years": 4,
+        "weight_kg": 700,
+        "price_brl_2026": 122800,
+        "score": 55
+    },
+    "trivia": "O Puma GT foi um dos esportivos mais icônicos já produzidos no Brasil, combinando design arrojado, leveza e uma dirigibilidade que conquistou gerações. Um verdadeiro símbolo da paixão por carros."
+}

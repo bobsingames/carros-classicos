@@ -4,7 +4,7 @@
     "brand": "WILLYS",
     "version": "BERLINETA 1.0",
     "body_type": "CUPÊ",
-    "points": 5,
+    "points": 3,
     "year": 1963,
     "launch_year": 1962,
     "end_year": 1966,
@@ -21,11 +21,11 @@
         "top_speed": 160,
         "zero_to_100": 14.1,
         "fuel_economy": 10,
-        "trunk": "N/D",
+        "trunk": 75,
         "production_years": 5,
         "weight_kg": 680,
         "price_brl_2026": 147300,
-        "score": 48
+        "score": 44
     },
     "trivia": "Primeiro esportivo brasileiro e primeiro carro nacional com carroceria de plástico e fibra de vidro, o Interlagos era a versão local do Alpine A108. Só 822 foram feitos."
 }

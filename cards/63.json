@@ -21,11 +21,11 @@
         "top_speed": 124.8,
         "zero_to_100": 31.3,
         "fuel_economy": 6.7,
-        "trunk": "N/D",
+        "trunk": 410,
         "production_years": 10,
         "weight_kg": 940,
         "price_brl_2026": 119900,
-        "score": 32
+        "score": 36
     },
     "trivia": "O DKW-Vemag Belcar foi um marco da indústria brasileira, unindo a engenharia alemã da DKW com a produção nacional da Vemag. Tornou-se símbolo de elegância, durabilidade e confiança nas décadas de 50 e 60."
 }

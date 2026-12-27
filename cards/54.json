@@ -21,11 +21,11 @@
         "top_speed": 135.5,
         "zero_to_100": 25,
         "fuel_economy": 8.9,
-        "trunk": "N/D",
+        "trunk": 120,
         "production_years": 16,
         "weight_kg": 840,
         "price_brl_2026": 123300,
-        "score": 44
+        "score": 41
     },
     "trivia": "O Miura Sport foi lançado em 1977 no Rio Grande do Sul e usava mecânica traseira da Volkswagen Brasília."
 }

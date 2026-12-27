@@ -72,6 +72,8 @@ def number(value):
 
 
 def stat_text(value, unit):
+    if value == "":  # carta em branco do template
+        return "", ""
     if value is None or value == "N/D":
         return "N/D", ""
     if unit == "R$":
@@ -381,7 +383,7 @@ def main():
     args = parser.parse_args()
     attributes = read_json(ROOT / "attributes.json")
 
-    with Image.open(ROOT / "template-cartas.png") as template:
+    with Image.open(ROOT / "templates" / "initial.png") as template:
         icons = load_stat_icons(template)
         args.output_dir.mkdir(parents=True, exist_ok=True)
         for card_number in args.cards:

@@ -103,7 +103,7 @@ def main():
     stat_keys = list(json.loads((ROOT / "attributes.json").read_text(encoding="utf-8")))
     full = len(sys.argv) == 1
     paths = sorted((ROOT / "cards").glob("*.json")) if full else [Path(a) for a in sys.argv[1:]]
-    failed = 0
+    failed, by_score = 0, {}
     for path in paths:
         try:
             card = json.loads(path.read_text(encoding="utf-8"))
@@ -115,6 +115,8 @@ def main():
             expected = f"{path.stem}/{DECK_SIZE}"
             if card.get("number") != expected:
                 errors.append(f"number {card.get('number')!r} deveria ser {expected!r}")
+            if isinstance(card.get("stats"), dict):
+                by_score.setdefault(card["stats"].get("score"), []).append(path.stem)
         failed += bool(errors)
         status = "ERRO" if errors else "ok"
         print(f"{path.name}: {status}" + (f" (sem dado: {', '.join(nulls)})" if nulls else ""))
@@ -127,6 +129,11 @@ def main():
             if numbers:
                 failed += 1
                 print(f"ERRO: {label}: {', '.join(sorted(numbers))}")
+        # O score é o desempate final do jogo, então não pode se repetir.
+        for score, numbers in by_score.items():
+            if len(numbers) > 1:
+                failed += 1
+                print(f"ERRO: score {score} repetido nas cartas {', '.join(numbers)}")
     print(f"{len(paths)} carta(s), {failed} problema(s)")
     return 1 if failed else 0
 

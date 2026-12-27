@@ -17,7 +17,7 @@ from html.parser import HTMLParser
 from math import cos, hypot, pi, sin
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+from PIL import Image
 
 from exemplos_manual import (
     ATRIBUTOS, EXEMPLOS, JOGADORES, JOGAVEIS, QUEIMADAS_DOS_EXEMPLOS, ROOT, SEMENTE, SORTEIO,
@@ -36,7 +36,7 @@ FONTES = [
 
 
 NOME_DO_JOGO = "Lendas de Garagem"
-CARTAS = ROOT / "preview3" / "versao-c"  # cartas prontas, geradas por render_molduras.py
+CARTAS = ROOT / "images" / "cards"  # cartas prontas, geradas por render_molduras.py
 
 
 def b64(dados):
@@ -53,7 +53,8 @@ def fontes_css():
 
 CSS = """
 @page{size:148mm 210mm;margin:0}
-:root{--navy:#061b26;--cream:#fbefda;--paper:#f1ddba;--red:#8e2118;--ink:#182c34;--rule:#c4a87f}
+:root{--navy:#061b26;--cream:#fbefda;--paper:#f1ddba;--red:#8e2118;--ink:#182c34;--rule:#c4a87f;--rust:#b9481f;--ochre:#c98a2b;
+--listras:linear-gradient(var(--red) 25%,var(--rust) 0 50%,var(--ochre) 0 75%,var(--navy) 0)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{font:10pt/1.36 Texto,sans-serif;color:var(--ink);background:#fff}
@@ -62,8 +63,10 @@ body{font:10pt/1.36 Texto,sans-serif;color:var(--ink);background:#fff}
 @media screen{body{background:#777}.pagina{margin:6mm auto}}
 h1{font:700 23pt/1 Estreita;color:var(--navy);display:flex;align-items:center;gap:3mm}
 h1 .n{background:var(--red);color:var(--cream);min-width:10mm;height:10mm;border-radius:2mm;display:grid;place-items:center;font-size:19pt}
-.filete{height:.6mm;background:var(--navy);margin:3mm 0 3mm}
+.filete{height:3.2mm;margin:2mm 0 2.6mm;position:relative}
+.filete:before{content:"";position:absolute;inset:0 -12mm 0 0;background:var(--listras);clip-path:polygon(1.4mm 0,100% 0,100% 100%,0 100%)}
 .rodape{position:absolute;left:12mm;right:12mm;bottom:6.5mm;font:700 9.5pt/1 Estreita;display:flex;justify-content:space-between;color:var(--ink)}
+.rodape span:first-child:before{content:"★";color:var(--red);margin-right:1.4mm}
 svg{display:block}
 
 /* Turno */
@@ -76,7 +79,7 @@ svg{display:block}
 .etapa p{margin-top:.6mm}
 .volta{position:absolute;right:0;top:0;width:10mm;height:131mm}
 .nota{background:var(--cream);border-radius:2mm;padding:2.6mm 4mm 2.6mm 6mm;margin-top:3.6mm;position:relative}
-.nota:before{content:"";position:absolute;left:2.4mm;top:2.6mm;bottom:2.6mm;width:1.2mm;background:var(--red)}
+.nota:before{content:"";position:absolute;left:2.4mm;top:2.6mm;bottom:2.6mm;width:1.5mm;background:linear-gradient(90deg,var(--red) 33.3%,var(--rust) 0 66.6%,var(--ochre) 0)}
 
 /* Textos e blocos */
 p+p{margin-top:1.6mm}
@@ -102,10 +105,13 @@ tr.fim td,tr.fim th{border-top:.8mm solid var(--navy);font-size:13pt;background:
 .jog{font:700 11pt/1 Estreita;color:var(--navy);text-align:center;height:5.6mm}
 .carta{border:.6mm solid var(--navy);border-radius:2mm;background:var(--cream);overflow:hidden;position:relative}
 .carta .nome{font:700 11pt/1.02 Estreita;color:var(--navy);height:9.6mm;padding:0 1.4mm;display:flex;align-items:center}
-.carta .linha{display:flex;justify-content:space-between;align-items:center;padding:0 1.4mm 1mm}
-.carta .ano{font:italic 700 12.5pt/1 Ano;color:var(--red)}
-.carta .pts{font:700 9.5pt/1 Estreita;border:.3mm solid var(--red);color:var(--red);border-radius:1mm;padding:.7mm 1mm;white-space:nowrap}
-.carta img{display:block;width:100%;height:14.6mm;object-fit:cover}
+.carta .linha{display:flex;justify-content:space-between;align-items:center;padding:0 1mm 0 0;height:6mm;background:var(--listras)}
+.carta .ano{font:italic 700 12.5pt/6mm Ano;color:var(--red);height:6mm;padding:0 2.2mm 0 1.4mm;background:var(--cream);clip-path:polygon(0 0,100% 0,calc(100% - 1.4mm) 100%,0 100%)}
+.carta .pts{font:700 9.5pt/1 Estreita;border:.3mm solid var(--navy);background:var(--cream);color:var(--navy);border-radius:.8mm;padding:.5mm .8mm;white-space:nowrap}
+.carta img{display:block;width:100%;height:13.4mm;object-fit:cover}
+.carta .foto{position:relative;background:var(--navy);padding:.7mm}
+.carta .foto img{border:.4mm solid var(--cream)}
+.carta .foto:after{content:"";position:absolute;inset:.5mm;--c:var(--red) 1.5mm,transparent 0;background:linear-gradient(135deg,var(--c)) 0 0,linear-gradient(225deg,var(--c)) 100% 0,linear-gradient(315deg,var(--c)) 100% 100%,linear-gradient(45deg,var(--c)) 0 100%;background-size:3mm 3mm;background-repeat:no-repeat}
 .carta .atr{background:var(--navy);color:var(--cream);padding:0 1mm;height:6mm;display:flex;align-items:center;gap:1mm;font:700 9.5pt/1 Estreita;white-space:nowrap}
 .carta .atr.longo{letter-spacing:-.06mm;gap:.6mm;padding:0 .7mm}
 .alta .carta img{height:21mm}
@@ -127,12 +133,14 @@ tr.fim td,tr.fim th{border-top:.8mm solid var(--navy);font-size:13pt;background:
 
 /* Capa, componentes e anatomia */
 .capa{padding:8mm}
-.capa .fundo{background:var(--navy);border-radius:5mm;height:100%;position:relative;overflow:hidden;color:var(--cream);text-align:center;padding-top:17mm}
-.capa .fundo:before{content:"";position:absolute;inset:2.4mm;border:.5mm solid var(--rule);border-radius:3.4mm}
-.capa h1{display:block;color:var(--cream);font-size:36pt}
-.capa .sub{font:700 16pt/1.2 Estreita;margin-top:4mm;color:var(--paper)}
-.capa .leque img{position:absolute;width:56mm;left:38mm;top:62mm;border-radius:2.4mm;transform-origin:50% 130%;box-shadow:0 0 0 .3mm var(--rule)}
-.capa .pe{position:absolute;left:0;right:0;bottom:11mm;font:700 14pt/1.35 Estreita}
+.capa .fundo{background:var(--navy);border:2.2mm solid var(--navy);border-radius:5mm;height:100%;position:relative;overflow:hidden;color:var(--cream);text-align:center}
+.capa .topo{background:linear-gradient(var(--cream),var(--paper));height:45mm;border-radius:3.2mm 3.2mm 0 0;padding-top:9mm;color:var(--red);font:14pt/1 DejaVu Sans,sans-serif;letter-spacing:3mm;text-indent:3mm}
+.capa h1{display:block;color:var(--navy);font-size:38pt;letter-spacing:0;text-indent:0;text-transform:uppercase;margin-top:6mm;white-space:nowrap}
+.capa .faixa{height:14mm;background:var(--listras);display:flex;align-items:center;justify-content:flex-end;padding-right:6mm}
+.capa .sub{font:700 17pt/1 Estreita;color:var(--navy);background:var(--cream);border:.5mm solid var(--navy);border-radius:1.4mm;padding:1.7mm 3.4mm;text-transform:uppercase}
+.capa .cantos{position:absolute;left:2mm;right:2mm;top:61mm;bottom:2mm;border:.7mm solid var(--cream);--c:var(--red) 6mm,transparent 0;background:linear-gradient(135deg,var(--c)) 0 0,linear-gradient(225deg,var(--c)) 100% 0,linear-gradient(315deg,var(--c)) 100% 100%,linear-gradient(45deg,var(--c)) 0 100%;background-size:9mm 9mm;background-repeat:no-repeat}
+.capa .leque img{position:absolute;width:57mm;left:35.3mm;top:71mm;border-radius:2.6mm;transform-origin:50% 130%;box-shadow:0 0 0 .3mm var(--rule)}
+.capa .pe{position:absolute;left:0;right:0;bottom:7mm;font:700 14pt/1.3 Estreita}
 .anat{position:relative;height:96mm;margin-top:1mm}
 .anat>img{position:absolute;left:0;top:0;width:64mm;height:96mm;border-radius:2.4mm}
 .anat>svg{position:absolute;left:0;top:0;width:124mm;height:96mm}
@@ -203,10 +211,9 @@ def foto(numero):
 
 @lru_cache
 def carta_inteira(numero, largura=1024):
-    """Carta renderizada, com a caixa do `score` coberta pela cor do painel."""
+    """Carta renderizada."""
     with Image.open(CARTAS / f"{numero}.png") as im:
         im = im.convert("RGB")
-    ImageDraw.Draw(im).rectangle((512, 955, 975, 1025), fill=NAVY)
     return jpeg(im, largura, 92)
 
 
@@ -231,7 +238,7 @@ def carta_reduzida(numero, chave):
     nome = html.escape(c["name"])
     return f"""<div class="carta"><div class="nome">{nome}</div>
 <div class="linha"><span class="ano">{c["year"]}</span><span class="pts">{pontos(c["points"])}</span></div>
-<img src="{foto(numero)}" alt="{nome}"><div class="atr{" longo" if len(a["label"]) > 14 else ""}">{picto(chave) if chave else ""}{html.escape(a["label"])}</div><div class="val">{n} <small>{u}</small></div></div>"""
+<div class="foto"><img src="{foto(numero)}" alt="{nome}"></div><div class="atr{" longo" if len(a["label"]) > 14 else ""}">{picto(chave) if chave else ""}{html.escape(a["label"])}</div><div class="val">{n} <small>{u}</small></div></div>"""
 
 
 def jogada(titulo, numero, chave, vence, selo=""):
@@ -444,7 +451,9 @@ def desenho_componentes():
         qtd = sum(carta(f"{n:02d}")["points"] == p for n in range(1, 66))
         for d in (16, 8, 0):
             s += f'<rect x="{x-88+d}" y="{22-d}" width="170" height="238" rx="18" fill="{CREAM}" stroke="{NAVY}" stroke-width="6"/>'
-        s += f'<circle cx="{x-3}" cy="118" r="56" fill="{RED}"/>' + texto(x - 3, 144, p, 78, CREAM)
+        for i, cor in enumerate((RED, "#b9481f", "#c98a2b", NAVY)):
+            s += f'<rect x="{x-85}" y="{90+i*14}" width="164" height="14.5" fill="{cor}"/>'
+        s += f'<circle cx="{x-3}" cy="118" r="56" fill="{RED}" stroke="{CREAM}" stroke-width="7"/>' + texto(x - 3, 144, p, 78, CREAM)
         s += texto(x - 3, 222, "ponto" if p == 1 else "pontos", 40)
         s += texto(x, 316, f"{qtd} cartas", 48, RED)
     return svg("0 0 1240 330", s, "fig-componentes")
@@ -458,7 +467,8 @@ def rotulo(chave):
 def capa():
     leq = "".join(f'<img src="{carta_inteira(n, 760)}" alt="" style="transform:rotate({g}deg)">'
                   for n, g in (("01", -17), ("39", 0), ("59", 17)))
-    return f"""<section class="pagina capa"><div class="fundo"><h1>{NOME_DO_JOGO}</h1><div class="sub">Manual do jogo</div>
+    return f"""<section class="pagina capa"><div class="fundo"><div class="topo">★★★<h1>{NOME_DO_JOGO}</h1></div>
+<div class="faixa"><div class="sub">Manual do jogo</div></div><div class="cantos"></div>
 <div class="leque">{leq}</div><div class="pe">65 carros produzidos no Brasil<br>2 a 6 jogadores</div></div></section>"""
 
 
@@ -485,14 +495,18 @@ EXPLICA = {
 }
 
 
+ALTURAS = (50, 205, 400, 595, 790)  # chamadas da anatomia, em décimos de mm
+
+
 def pagina_anatomia(n):
     c = carta("53")
     e = 640 / 1024  # px da carta -> décimos de mm
-    alvos = [((796, 240), 100), ((170, 357), 275), ((502, 990), 555), ((967, 1206), 775)]
+    alvos = [((796, 240), ALTURAS[0]), ((170, 357), ALTURAS[1]), ((400, 961), ALTURAS[2]), ((967, 990), ALTURAS[3]), ((967, 1206), ALTURAS[4])]
     ch = [
         ("Nome", f"O carro desta carta: {c['name'].title().replace('Gte', 'GTE')}."),
         ("Ano", f"O ano do carro: {c['year']}. Serve também para definir quem começa."),
         ("Pontos", f"Quanto a carta vale para quem vence a rodada. Aqui, {pontos(c['points']).replace(' ', '&nbsp;')}."),
+        ("Desempenho geral", "Nota que não se repete em nenhuma carta. Só serve para o desempate final."),
         ("Atributos", "Os 8 números que você compara com os dos outros jogadores."),
     ]
     s = blocos = ""
@@ -506,7 +520,8 @@ def pagina_anatomia(n):
     atrs = "".join(f'<div>{picto(k)}<span><b>{ATRIBUTOS[k]["label"]}</b>{EXPLICA[k]}</span></div>' for k in JOGAVEIS)
     return pagina("Anatomia da carta", f"""<div class="anat"><img src="{carta_inteira('53')}" alt="Carta do Puma GTE">{svg("0 0 1240 960", s, "fig-anatomia")}{blocos}</div>
 <h3>Os 8 atributos</h3><div class="atrs">{atrs}</div>
-<p style="margin-top:3mm">As demais informações da carta são curiosidades. Não as use na comparação.</p>""", n)
+<p style="margin-top:3mm">As demais informações da carta são curiosidades. Não as use na comparação.</p>
+<div class="nota junto"><b>Imagens:</b> as fotos são meramente ilustrativas e pertencem aos seus autores. Não temos nenhum direito sobre elas.</div>""", n)
 
 
 def pagina_preparacao(n):
@@ -622,7 +637,7 @@ def pagina_fim(n):
         "<b>Subtraia</b> os pontos das queimadas.",
     ) + f"""<div style="margin:5mm 0 3mm">{desenho_conta(*exemplo_conta())}</div>
 <p>Este é o total de Diego no exemplo da página 11. Quem tiver o maior total vence.</p>
-<div class="nota junto"><b>Empate no total:</b> [A DEFINIR: vence quem queimou menos cartas]</div>
+<div class="nota junto"><b>Empate no total:</b> vence quem queimou menos cartas. Ainda igual? Cada empatado mostra, entre as cartas que recolheu, a de maior Desempenho geral. O maior número vence.</div>
 <h3>Quantas rodadas dura a partida</h3>
 <table><thead><tr><th>Jogadores</th>{"".join(f"<th>{i}</th>" for i in ns)}</tr></thead>
 <tbody><tr><th>Rodadas, sem queima</th>{"".join(f"<td>{rodadas_sem_queima(i)}</td>" for i in ns)}</tr></tbody></table>""", n, "folgada")
@@ -679,7 +694,7 @@ def pagina_resumo(n):
 <div class="quadro"><b class="t">Empate</b>Vence quem escolheu o atributo, se empatou. Senão, vence o empatado mais próximo à direita de quem escolheu.</div>
 <div class="quadro"><b class="t">Queima</b>Sem cartas no monte, não há queima. No final, subtraia os pontos das suas queimadas.</div>
 <div class="quadro"><b class="t">Fim</b>O monte não dá para todos? Ninguém repõe. Joguem as cartas da mão e contem os pontos.</div>
-<div class="quadro"><b class="t">Total</b>Pontos ganhos − queimadas = total. O maior total vence. Empate: [A DEFINIR: quem queimou menos cartas].</div></div>""", n, "resumo")
+<div class="quadro"><b class="t">Total</b>Pontos ganhos − queimadas = total. O maior total vence. Empate: menos queimadas; depois, a carta recolhida de maior Desempenho geral.</div></div>""", n, "resumo")
 
 
 # ---------------------------------------------------------------- Markdown
@@ -834,8 +849,8 @@ def gravar_markdown(paginas):
             fundo = f'<rect x="-40" y="-30" width="{w+80}" height="{h+60}" rx="24" fill="#fff"/>'
             if fig == "anatomia":
                 fundo += f'<image href="{carta_inteira("53", 640)}" width="640" height="960"/>'
-                for i, t in enumerate(("Nome", "Ano", "Pontos", "Atributos")):
-                    fundo += texto(812, (100, 275, 555, 775)[i] + 14, t, 42, RED, "start")
+                for i, t in enumerate(("Nome", "Ano", "Pontos", "Desempenho geral", "Atributos")):
+                    fundo += texto(812, ALTURAS[i] + 14, t, 42, RED, "start")
             corpo = re.sub(r'viewBox="[^"]+"', f'viewBox="-40 -30 {w+80} {h+60}" width="720"', corpo).replace(">", ">" + fundo, 1)
             corpo = corpo.replace('font-family="Estreita"', "font-family=\"'PT Sans Narrow','Arial Narrow',Arial,sans-serif\"")
             (pasta / f"{fig}.svg").write_text("<svg" + corpo.replace("><", ">\n<") + "\n", encoding="utf-8")
@@ -895,7 +910,7 @@ def main():
     SAIDA.mkdir(exist_ok=True)
     paginas = [capa(), pagina_visao(2), pagina_anatomia(3), pagina_preparacao(4), pagina_turno(5), pagina_exemplo(6),
                pagina_baixo(7), pagina_queima(8), pagina_empates(9), pagina_fim(10), pagina_contagem(11), pagina_resumo(12)]
-    doc = (f'<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Manual do jogo</title>'
+    doc = (f'<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>{NOME_DO_JOGO} – Manual do jogo</title>'
            f"<style>{fontes_css()}{CSS}</style></head><body>{''.join(paginas)}</body></html>")
     alvo, pdf = SAIDA / "manual.html", SAIDA / "manual.pdf"
     alvo.write_text(doc, encoding="utf-8")

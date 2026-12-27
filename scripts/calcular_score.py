@@ -9,8 +9,9 @@ Com --check, só confere se os valores gravados estão atualizados.
 2. A nota do carro é a média ponderada pelos pesos abaixo. Atributo N/D sai da conta e o peso
    dele é redistribuído entre os demais, sem punir nem premiar a carta.
 3. O resultado é esticado para a faixa de LOW (pior carta) a HIGH (melhor carta).
-4. Não há empates: cartas que se igualariam descem o mínimo para ficarem distintas.
-   A ordem das médias nunca muda.
+4. Nenhum número se repete, porque o score é o desempate final do jogo. As cartas próximas se
+   afastam para cima e para baixo só o necessário, com o menor desvio total possível, e a
+   ordem das médias nunca muda. Médias idênticas são separadas pelas notas de TIEBREAK.
 A robustez vem de robustez.json (nota editorial de 1 a 5, editável) e entra direto como 0 a 1.
 Peso não entra: já influencia aceleração e consumo, e contaria duas vezes.
 O score é relativo: rode de novo sempre que uma carta ou um peso mudar.
@@ -27,6 +28,7 @@ WEIGHTS = {
     "price_brl_2026": 5,                              # valor: 5
 }
 LOW, HIGH = 10, 100
+TIEBREAK = ("zero_to_100", "power", "top_speed")  # quem anda mais fica na frente
 
 
 def grades(cards, key, wins):
@@ -58,14 +60,26 @@ def scores(cards, attributes):
         known = [key for key in WEIGHTS if name in table[key]]
         raw[name] = sum(WEIGHTS[k] * table[k][name] for k in known) / sum(WEIGHTS[k] for k in known)
     low, high = min(raw.values()), max(raw.values())
-    order = sorted(raw, key=lambda name: (-raw[name], name))
-    result, ceiling = {}, HIGH
-    for position, name in enumerate(order):
-        ideal = round(LOW + (HIGH - LOW) * (raw[name] - low) / (high - low))
-        floor = LOW + len(order) - 1 - position  # reserva um valor para cada carta seguinte
-        result[name] = max(min(ideal, ceiling), floor)
-        ceiling = result[name] - 1
+    speed = {name: sum(WEIGHTS[k] * table[k].get(name, 0) for k in TIEBREAK) for name in cards}
+    order = sorted(raw, key=lambda name: (-round(raw[name], 9), -speed[name], name))
+    ideal = [LOW + (HIGH - LOW) * (raw[name] - low) / (high - low) for name in order]
+    result = dict(zip(order, distinct(ideal)))
+    assert len(set(result.values())) == len(result), "score repetido"
     return result
+
+
+def distinct(ideal):
+    """Inteiros decrescentes e distintos mais próximos (mínimos quadrados) de uma lista decrescente."""
+    # Somando a posição, "distintos" vira "sem subir": resolve-se juntando em blocos quem sobe.
+    blocks = []
+    for position, value in enumerate(ideal):
+        blocks.append([value + position, 1])
+        while len(blocks) > 1 and blocks[-2][0] < blocks[-1][0]:
+            value, size = blocks.pop()
+            blocks[-1] = [(blocks[-1][0] * blocks[-1][1] + value * size) / (blocks[-1][1] + size), blocks[-1][1] + size]
+    flat = [value for value, size in blocks for _ in range(size)]
+    floor = LOW + len(ideal) - 1
+    return [round(min(max(value, floor), HIGH)) - position for position, value in enumerate(flat)]
 
 
 def main():

@@ -45,7 +45,8 @@ Cada carta vale 1, 3 ou 5 pontos. O baralho tem esta divisão:
 1. **Nome:** O carro desta carta: Puma GTE.
 2. **Ano:** O ano do carro: 1976. Serve também para definir quem começa.
 3. **Pontos:** Quanto a carta vale para quem vence a rodada. Aqui, 3 pontos.
-4. **Atributos:** Os 8 números que você compara com os dos outros jogadores.
+4. **Desempenho geral:** Nota que não se repete em nenhuma carta. Só serve para o desempate final.
+5. **Atributos:** Os 8 números que você compara com os dos outros jogadores.
 
 ### Os 8 atributos
 
@@ -220,7 +221,7 @@ O fim começa quando o monte não dá para todos reporem.
 
 Este é o total de Diego no [Exemplo de contagem](#exemplo-de-contagem). Quem tiver o maior total vence.
 
-> **Empate no total:** [A DEFINIR: vence quem queimou menos cartas]
+> **Empate no total:** vence quem queimou menos cartas. Ainda igual? Cada empatado mostra, entre as cartas que recolheu, a de maior Desempenho geral. O maior número vence.
 
 ### Quantas rodadas dura a partida
 
@@ -277,4 +278,4 @@ O total de Diego cai de 50 para 40.
 
 **Fim:** O monte não dá para todos? Ninguém repõe. Joguem as cartas da mão e contem os pontos.
 
-**Total:** Pontos ganhos − queimadas = total. O maior total vence. Empate: [A DEFINIR: quem queimou menos cartas].
+**Total:** Pontos ganhos − queimadas = total. O maior total vence. Empate: menos queimadas; depois, a carta recolhida de maior Desempenho geral.
